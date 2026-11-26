@@ -1,0 +1,755 @@
+{
+  "kosum": {
+    "fatura": 200,
+    "model_sayisi": 3,
+    "kademe_sayisi": 2,
+    "kademe_I_alan": 5,
+    "katsayi": 8,
+    "baglam": 32768
+  },
+  "renk_olcegi": {
+    "esik_1": 30,
+    "esik_2": 50,
+    "baraj": 70,
+    "esik_4": 90,
+    "kademe_sayisi": 5
+  },
+  "taban_modelsiz_200": {
+    "I_temiz_kati": 142,
+    "I_temiz_oran": 0.71,
+    "II_temiz_kati": 142,
+    "II_temiz_oran": 0.71
+  },
+  "qwen3_8_2b_distill": {
+    "grup": 3,
+    "parametre": 2000000000.0,
+    "toplam_sn": 3974.9,
+    "I_tekil": {
+      "kati": 0,
+      "esnek": 125,
+      "fatura_dk": 55.439,
+      "p50": 1.07,
+      "cikis": 87.4,
+      "hata": {
+        "cit_icinde": 125,
+        "yanlis_etiket": 75
+      },
+      "hiz": 1.0
+    },
+    "I_eslesme": {
+      "ikisi_de": 0,
+      "yalniz_model": 0,
+      "yalniz_taban": 142,
+      "hicbiri": 58,
+      "mcnemar_p": 0.0
+    },
+    "II_tekil": {
+      "kati": 0,
+      "esnek": 29,
+      "fatura_dk": 20.305,
+      "p50": 3.008,
+      "cikis": 409.6,
+      "hata": {
+        "yanlis_etiket": 169,
+        "ayristirma_hatasi": 2,
+        "cit_icinde": 29
+      },
+      "hiz": 1.0
+    },
+    "II_eslesme": {
+      "ikisi_de": 0,
+      "yalniz_model": 0,
+      "yalniz_taban": 142,
+      "hicbiri": 58,
+      "mcnemar_p": 0.0
+    },
+    "I_1x8x1": {
+      "kati": 0,
+      "esnek": 125,
+      "fatura_dk": 56.996,
+      "p50": 8.082,
+      "cikis": 88.5,
+      "hata": {
+        "cit_icinde": 125,
+        "yanlis_etiket": 75
+      },
+      "hiz": 1.03
+    },
+    "II_1x8x1": {
+      "kati": 0,
+      "esnek": 28,
+      "fatura_dk": 25.442,
+      "p50": 19.293,
+      "cikis": 411.4,
+      "hata": {
+        "yanlis_etiket": 171,
+        "ayristirma_hatasi": 1,
+        "cit_icinde": 28
+      },
+      "hiz": 1.25
+    },
+    "I_1x1x8": {
+      "kati": 0,
+      "esnek": 163,
+      "fatura_dk": 71.997,
+      "p50": 6.683,
+      "cikis": 698.4,
+      "hata": {
+        "cit_icinde": 163,
+        "yanlis_etiket": 37
+      },
+      "hiz": 1.3
+    },
+    "II_1x1x8": {
+      "kati": 0,
+      "esnek": 63,
+      "fatura_dk": 19.695,
+      "p50": 23.673,
+      "cikis": 3143.9,
+      "hata": {
+        "yanlis_etiket": 137,
+        "cit_icinde": 63
+      },
+      "hiz": 0.97
+    },
+    "I_2x2x2": {
+      "kati": 0,
+      "esnek": 180,
+      "fatura_dk": 90.308,
+      "p50": 5.305,
+      "cikis": 182.5,
+      "hata": {
+        "cit_icinde": 180,
+        "yanlis_etiket": 20
+      },
+      "hiz": 1.63
+    },
+    "II_2x2x2": {
+      "kati": 0,
+      "esnek": 59,
+      "fatura_dk": 28.205,
+      "p50": 17.109,
+      "cikis": 833.6,
+      "hata": {
+        "yanlis_etiket": 141,
+        "cit_icinde": 59
+      },
+      "hiz": 1.39
+    },
+    "I_2x1x4": {
+      "kati": 0,
+      "esnek": 176,
+      "fatura_dk": 84.403,
+      "p50": 5.692,
+      "cikis": 356.0,
+      "hata": {
+        "cit_icinde": 176,
+        "yanlis_etiket": 24
+      },
+      "hiz": 1.52
+    },
+    "II_2x1x4": {
+      "kati": 0,
+      "esnek": 73,
+      "fatura_dk": 23.769,
+      "p50": 19.81,
+      "cikis": 1602.6,
+      "hata": {
+        "yanlis_etiket": 123,
+        "cit_icinde": 73,
+        "ayristirma_hatasi": 4
+      },
+      "hiz": 1.17
+    },
+    "I_8x1x1": {
+      "kati": 0,
+      "esnek": 126,
+      "fatura_dk": 111.15,
+      "p50": 4.24,
+      "cikis": 87.1,
+      "hata": {
+        "cit_icinde": 126,
+        "yanlis_etiket": 74
+      },
+      "hiz": 2.0
+    },
+    "II_8x1x1": {
+      "kati": 0,
+      "esnek": 28,
+      "fatura_dk": 30.327,
+      "p50": 15.853,
+      "cikis": 409.3,
+      "hata": {
+        "yanlis_etiket": 169,
+        "ayristirma_hatasi": 3,
+        "cit_icinde": 28
+      },
+      "hiz": 1.49
+    },
+    "I_esnek_oran": 0.625,
+    "II_esnek_oran": 0.145,
+    "anlatim_yuz_yirmi_bes": 125,
+    "anlatim_I_fatura_dk": 55
+  },
+  "minicpm5_2b": {
+    "grup": 3,
+    "parametre": 2516756480,
+    "toplam_sn": 4344.9,
+    "I_tekil": {
+      "kati": 198,
+      "esnek": 198,
+      "fatura_dk": 66.489,
+      "p50": 0.901,
+      "cikis": 57.8,
+      "hata": {
+        "yanlis_etiket": 2
+      },
+      "hiz": 1.0
+    },
+    "I_eslesme": {
+      "ikisi_de": 140,
+      "yalniz_model": 58,
+      "yalniz_taban": 2,
+      "hicbiri": 0,
+      "mcnemar_p": 0.0
+    },
+    "II_tekil": {
+      "kati": 151,
+      "esnek": 151,
+      "fatura_dk": 16.563,
+      "p50": 3.614,
+      "cikis": 307.3,
+      "hata": {
+        "yanlis_etiket": 49
+      },
+      "hiz": 1.0
+    },
+    "II_eslesme": {
+      "ikisi_de": 107,
+      "yalniz_model": 44,
+      "yalniz_taban": 35,
+      "hicbiri": 14,
+      "mcnemar_p": 0.3682
+    },
+    "I_1x8x1": {
+      "kati": 198,
+      "esnek": 198,
+      "fatura_dk": 64.203,
+      "p50": 7.728,
+      "cikis": 57.8,
+      "hata": {
+        "yanlis_etiket": 2
+      },
+      "hiz": 0.97
+    },
+    "II_1x8x1": {
+      "kati": 148,
+      "esnek": 148,
+      "fatura_dk": 19.047,
+      "p50": 25.62,
+      "cikis": 307.3,
+      "hata": {
+        "yanlis_etiket": 52
+      },
+      "hiz": 1.15
+    },
+    "I_1x1x8": {
+      "kati": 200,
+      "esnek": 200,
+      "fatura_dk": 63.106,
+      "p50": 7.881,
+      "cikis": 553.7,
+      "hiz": 0.95
+    },
+    "II_1x1x8": {
+      "kati": 142,
+      "esnek": 142,
+      "fatura_dk": 18.322,
+      "p50": 26.576,
+      "cikis": 2421.3,
+      "hata": {
+        "yanlis_etiket": 50,
+        "ayristirma_hatasi": 8
+      },
+      "hiz": 1.11
+    },
+    "I_2x2x2": {
+      "kati": 192,
+      "esnek": 192,
+      "fatura_dk": 117.988,
+      "p50": 4.039,
+      "cikis": 123.6,
+      "hata": {
+        "yanlis_etiket": 8
+      },
+      "hiz": 1.77
+    },
+    "II_2x2x2": {
+      "kati": 150,
+      "esnek": 150,
+      "fatura_dk": 30.969,
+      "p50": 15.396,
+      "cikis": 630.5,
+      "hata": {
+        "yanlis_etiket": 48,
+        "ayristirma_hatasi": 2
+      },
+      "hiz": 1.87
+    },
+    "I_2x1x4": {
+      "kati": 192,
+      "esnek": 192,
+      "fatura_dk": 87.845,
+      "p50": 5.518,
+      "cikis": 274.0,
+      "hata": {
+        "yanlis_etiket": 8
+      },
+      "hiz": 1.32
+    },
+    "II_2x1x4": {
+      "kati": 156,
+      "esnek": 156,
+      "fatura_dk": 22.529,
+      "p50": 21.173,
+      "cikis": 1258.7,
+      "hata": {
+        "yanlis_etiket": 44
+      },
+      "hiz": 1.36
+    },
+    "I_8x1x1": {
+      "kati": 198,
+      "esnek": 198,
+      "fatura_dk": 115.693,
+      "p50": 4.186,
+      "cikis": 57.9,
+      "hata": {
+        "yanlis_etiket": 2
+      },
+      "hiz": 1.74
+    },
+    "II_8x1x1": {
+      "kati": 152,
+      "esnek": 152,
+      "fatura_dk": 23.271,
+      "p50": 20.057,
+      "cikis": 307.4,
+      "hata": {
+        "yanlis_etiket": 48
+      },
+      "hiz": 1.4
+    },
+    "parametre_milyar": 2.5,
+    "I_oran": 0.99,
+    "II_oran": 0.755,
+    "anlatim_yuzde_doksan_dokuz": 99,
+    "anlatim_yuzde_yetmis_bes": 75,
+    "anlatim_I_fatura_dk": 66
+  },
+  "qwen3_5_2b": {
+    "grup": 3,
+    "parametre": 1881825088,
+    "toplam_sn": 4140.5,
+    "I_tekil": {
+      "kati": 192,
+      "esnek": 192,
+      "fatura_dk": 49.524,
+      "p50": 1.199,
+      "cikis": 72.2,
+      "hata": {
+        "yanlis_etiket": 8
+      },
+      "hiz": 1.0
+    },
+    "I_eslesme": {
+      "ikisi_de": 135,
+      "yalniz_model": 57,
+      "yalniz_taban": 7,
+      "hicbiri": 1,
+      "mcnemar_p": 0.0
+    },
+    "II_tekil": {
+      "kati": 88,
+      "esnek": 88,
+      "fatura_dk": 16.02,
+      "p50": 3.806,
+      "cikis": 365.0,
+      "hata": {
+        "yanlis_etiket": 112
+      },
+      "hiz": 1.0
+    },
+    "II_eslesme": {
+      "ikisi_de": 64,
+      "yalniz_model": 24,
+      "yalniz_taban": 78,
+      "hicbiri": 34,
+      "mcnemar_p": 0.0
+    },
+    "I_1x8x1": {
+      "kati": 192,
+      "esnek": 192,
+      "fatura_dk": 64.377,
+      "p50": 7.514,
+      "cikis": 72.3,
+      "hata": {
+        "yanlis_etiket": 8
+      },
+      "hiz": 1.3
+    },
+    "II_1x8x1": {
+      "kati": 93,
+      "esnek": 93,
+      "fatura_dk": 26.102,
+      "p50": 18.493,
+      "cikis": 365.7,
+      "hata": {
+        "yanlis_etiket": 107
+      },
+      "hiz": 1.63
+    },
+    "I_1x1x8": {
+      "kati": 191,
+      "esnek": 191,
+      "fatura_dk": 73.063,
+      "p50": 6.423,
+      "cikis": 557.9,
+      "hata": {
+        "yanlis_etiket": 9
+      },
+      "hiz": 1.48
+    },
+    "II_1x1x8": {
+      "kati": 61,
+      "esnek": 61,
+      "fatura_dk": 17.975,
+      "p50": 28.891,
+      "cikis": 2421.2,
+      "hata": {
+        "yanlis_etiket": 108,
+        "eksik_kategori": 23,
+        "ayristirma_hatasi": 8
+      },
+      "hiz": 1.12
+    },
+    "I_2x2x2": {
+      "kati": 185,
+      "esnek": 185,
+      "fatura_dk": 104.156,
+      "p50": 4.585,
+      "cikis": 142.2,
+      "hata": {
+        "yanlis_etiket": 13,
+        "ayristirma_hatasi": 2
+      },
+      "hiz": 2.1
+    },
+    "II_2x2x2": {
+      "kati": 73,
+      "esnek": 73,
+      "fatura_dk": 39.924,
+      "p50": 11.795,
+      "cikis": 527.2,
+      "hata": {
+        "yanlis_etiket": 59,
+        "eksik_kategori": 64,
+        "ayristirma_hatasi": 4
+      },
+      "hiz": 2.49
+    },
+    "I_2x1x4": {
+      "kati": 190,
+      "esnek": 190,
+      "fatura_dk": 88.496,
+      "p50": 5.405,
+      "cikis": 281.7,
+      "hata": {
+        "yanlis_etiket": 10
+      },
+      "hiz": 1.79
+    },
+    "II_2x1x4": {
+      "kati": 89,
+      "esnek": 89,
+      "fatura_dk": 26.419,
+      "p50": 19.231,
+      "cikis": 1186.3,
+      "hata": {
+        "yanlis_etiket": 76,
+        "eksik_kategori": 35
+      },
+      "hiz": 1.65
+    },
+    "I_8x1x1": {
+      "kati": 194,
+      "esnek": 194,
+      "fatura_dk": 105.145,
+      "p50": 4.586,
+      "cikis": 72.2,
+      "hata": {
+        "yanlis_etiket": 6
+      },
+      "hiz": 2.12
+    },
+    "II_8x1x1": {
+      "kati": 90,
+      "esnek": 90,
+      "fatura_dk": 21.759,
+      "p50": 19.979,
+      "cikis": 413.9,
+      "hata": {
+        "yanlis_etiket": 104,
+        "kesildi": 6
+      },
+      "hiz": 1.36
+    },
+    "parametre_milyar": 1.9,
+    "I_oran": 0.96,
+    "II_oran": 0.44,
+    "goruntu_okur": true,
+    "anlatim_yuzde_doksan_alti": 96,
+    "anlatim_yuzde_kirk_dort": 44,
+    "anlatim_I_fatura_dk": 50
+  },
+  "taban_ile_esnek_fark_qwen": {
+    "fark": 67,
+    "II_fark": 59
+  },
+  "onceki_gruplar": {
+    "en_iyi_I_onceki": 161,
+    "en_iyi_II_onceki": 12,
+    "minicpm5_1b_I": 147,
+    "minicpm5_1b_yuva_hiz": 0.89,
+    "boyu_1_7_alti_parti_en_iyi": 8,
+    "onceki_model_sayisi": 7
+  },
+  "kip_kiyasi_qwen35_24": {
+    "II_manuel_kazanc_oran": 0.21,
+    "I_manuel_kazanc_oran": 0.05
+  },
+  "gurultu": {
+    "kosum": {
+      "fatura": 200,
+      "tohum": 42,
+      "uretici_surumu": 5,
+      "model_sayisi_toplam": 10,
+      "erken_durma_esigi": 30,
+      "karisma_orani": 0.06,
+      "bosluk_orani": 0.08
+    },
+    "eslesme_temiz_gurultu": {
+      "ayni_beklenen": 200,
+      "temiz_taban_simdi": 142,
+      "temiz_taban_kayit_0210": 142,
+      "eslesme": true
+    },
+    "taban_modelsiz": {
+      "I_kati": 55,
+      "I_oran": 0.275,
+      "II_kati": 6,
+      "II_oran": 0.03,
+      "I_temiz_kati_0210": 142
+    },
+    "qwen3_8_2b_distill": {
+      "I": {
+        "n": 200,
+        "kati": 0,
+        "kati_oran": 0.0,
+        "kati_pay": 0.0,
+        "esnek_oran": 0.49,
+        "esnek": 98,
+        "alan_f1": 0.879,
+        "hata": {
+          "cit_icinde": 98,
+          "yanlis_etiket": 102
+        },
+        "sure_medyan_sn": 0.777,
+        "fatura_dk": 77.2,
+        "taban_eslesme": {
+          "yalniz_program": 55,
+          "yalniz_model": 0,
+          "ikisi": 0,
+          "mcnemar_p": 5.55e-17
+        },
+        "taban_eslesme_esnek": {
+          "yalniz_program": 19,
+          "yalniz_model": 62,
+          "ikisi": 36,
+          "mcnemar_p": 1.77e-06
+        },
+        "temiz_eslesme": {
+          "temiz_kati": 0,
+          "temizde_dogru_gurultude_yanlis": 0,
+          "temizde_yanlis_gurultude_dogru": 0
+        }
+      },
+      "II": {
+        "n": 200,
+        "kati": 0,
+        "kati_oran": 0.0,
+        "kati_pay": 0.0,
+        "esnek_oran": 0.05,
+        "esnek": 10,
+        "alan_f1": 0.8515,
+        "hata": {
+          "yanlis_etiket": 185,
+          "cit_icinde": 10,
+          "ayristirma_hatasi": 5
+        },
+        "sure_medyan_sn": 3.151,
+        "fatura_dk": 19.0,
+        "taban_eslesme": {
+          "yalniz_program": 6,
+          "yalniz_model": 0,
+          "ikisi": 0,
+          "mcnemar_p": 0.0312
+        },
+        "taban_eslesme_esnek": {
+          "yalniz_program": 6,
+          "yalniz_model": 10,
+          "ikisi": 0,
+          "mcnemar_p": 0.454
+        },
+        "temiz_eslesme": {
+          "temiz_kati": 0,
+          "temizde_dogru_gurultude_yanlis": 0,
+          "temizde_yanlis_gurultude_dogru": 0
+        }
+      }
+    },
+    "minicpm5_2b": {
+      "I": {
+        "n": 200,
+        "kati": 143,
+        "kati_oran": 0.715,
+        "kati_pay": 0.0626,
+        "esnek_oran": 0.715,
+        "esnek": 143,
+        "alan_f1": 0.938,
+        "hata": {
+          "yanlis_etiket": 57
+        },
+        "sure_medyan_sn": 0.715,
+        "fatura_dk": 83.9,
+        "taban_eslesme": {
+          "yalniz_program": 4,
+          "yalniz_model": 92,
+          "ikisi": 51,
+          "mcnemar_p": 8.76e-23
+        },
+        "temiz_eslesme": {
+          "temiz_kati": 198,
+          "temizde_dogru_gurultude_yanlis": 55,
+          "temizde_yanlis_gurultude_dogru": 0
+        }
+      },
+      "II": {
+        "n": 200,
+        "kati": 35,
+        "kati_oran": 0.175,
+        "kati_pay": 0.0527,
+        "esnek_oran": 0.175,
+        "esnek": 35,
+        "alan_f1": 0.8932,
+        "hata": {
+          "ayristirma_hatasi": 5,
+          "yanlis_etiket": 160
+        },
+        "sure_medyan_sn": 2.931,
+        "fatura_dk": 20.5,
+        "taban_eslesme": {
+          "yalniz_program": 3,
+          "yalniz_model": 32,
+          "ikisi": 3,
+          "mcnemar_p": 4.18e-07
+        },
+        "temiz_eslesme": {
+          "temiz_kati": 151,
+          "temizde_dogru_gurultude_yanlis": 116,
+          "temizde_yanlis_gurultude_dogru": 0
+        }
+      }
+    },
+    "qwen3_5_2b": {
+      "I": {
+        "n": 200,
+        "kati": 144,
+        "kati_oran": 0.72,
+        "kati_pay": 0.0622,
+        "esnek_oran": 0.72,
+        "esnek": 144,
+        "alan_f1": 0.933,
+        "hata": {
+          "yanlis_etiket": 55,
+          "ayristirma_hatasi": 1
+        },
+        "sure_medyan_sn": 0.83,
+        "fatura_dk": 72.3,
+        "taban_eslesme": {
+          "yalniz_program": 7,
+          "yalniz_model": 96,
+          "ikisi": 48,
+          "mcnemar_p": 4.21e-21
+        },
+        "temiz_eslesme": {
+          "temiz_kati": 192,
+          "temizde_dogru_gurultude_yanlis": 49,
+          "temizde_yanlis_gurultude_dogru": 1
+        }
+      },
+      "II": {
+        "n": 200,
+        "kati": 31,
+        "kati_oran": 0.155,
+        "kati_pay": 0.0502,
+        "esnek_oran": 0.155,
+        "esnek": 31,
+        "alan_f1": 0.8751,
+        "hata": {
+          "yanlis_etiket": 165,
+          "ayristirma_hatasi": 3,
+          "uydurma_alan": 1
+        },
+        "sure_medyan_sn": 3.343,
+        "fatura_dk": 17.9,
+        "taban_eslesme": {
+          "yalniz_program": 4,
+          "yalniz_model": 29,
+          "ikisi": 2,
+          "mcnemar_p": 1.09e-05
+        },
+        "temiz_eslesme": {
+          "temiz_kati": 88,
+          "temizde_dogru_gurultude_yanlis": 61,
+          "temizde_yanlis_gurultude_dogru": 4
+        }
+      }
+    },
+    "grup1_gurultu_I": {
+      "minicpm5-1b": {
+        "kati": 91
+      },
+      "google/gemma-3-1b": {
+        "kati": 0
+      },
+      "llama-3.2-1b-instruct": {
+        "kati": 0
+      },
+      "smollm2-1.7b-instruct": {
+        "kati": 91
+      }
+    },
+    "grup2_gurultu_I": {
+      "liquid/lfm2-1.2b": {
+        "kati": 56
+      },
+      "liquid/lfm2.5-1.2b": {
+        "kati": 103
+      },
+      "qwen/qwen3-1.7b": {
+        "kati": 68
+      }
+    }
+  }
+}

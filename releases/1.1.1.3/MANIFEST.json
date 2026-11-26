@@ -1,0 +1,65 @@
+{
+  "uretim": "2026-11-26T21:55:38+00:00",
+  "kunye": {
+    "release": "1.1.1.3",
+    "repository": "littlelocalmachines/llm-test-office",
+    "sealed_at": "2026-11-26T21:55:38+00:00"
+  },
+  "dosyalar": [
+    {
+      "yol": "FACTS.json",
+      "bayt": 15731,
+      "sha256": "c7d974b2bb630251825c97376ddde345b74667d5c232adb7884086789c61f08e"
+    },
+    {
+      "yol": "HARDWARE.json",
+      "bayt": 418,
+      "sha256": "0e8c3e076c2593dd2412f41a3f686e2c822ddaced8a6a20d52cfbd36f666bb64"
+    },
+    {
+      "yol": "MODELS.json",
+      "bayt": 3278,
+      "sha256": "2333850a4f1ed80a0545209897fc7fadac7047495c36f77211bd608d2fbcfb96"
+    },
+    {
+      "yol": "package.zip",
+      "bayt": 243995,
+      "sha256": "f6948dec9d5540f0bc8ac0c98da82f294b606ac1ee78aa0497d47631aa4c5ae3"
+    },
+    {
+      "yol": "README.md",
+      "bayt": 2914,
+      "sha256": "2d521d6c2dc5f7dc31251ea987612be5a2adeb0c6f293fb26849153ab77e3890"
+    },
+    {
+      "yol": "RERUN.md",
+      "bayt": 2531,
+      "sha256": "0b92b5a4b1772ddcaaa12f6e755b324e4442b3f0d5f5f10cf2e41de2cae443e4"
+    },
+    {
+      "yol": "results.csv",
+      "bayt": 1409,
+      "sha256": "5fcf3967c2bc36c218177828e31d41e847b8c40a22715d124ccb33fc97858951"
+    },
+    {
+      "yol": "RESULTS.md",
+      "bayt": 2007,
+      "sha256": "862e554c01cece7d030e22d8300c4132ff02988949e30948cf100f46d54b18b0"
+    },
+    {
+      "yol": "STERILIZATION.md",
+      "bayt": 874,
+      "sha256": "312bffa836882e14aaad313d827be14e2d03d6bb3e6a576f67f06c5048e63411"
+    },
+    {
+      "yol": "TRANSCRIPT_EN.md",
+      "bayt": 19186,
+      "sha256": "1d4bb92ec6962f2fd69050780e8a2b4d139bf1037ea78904277a92c904d1f6cb"
+    },
+    {
+      "yol": "TRANSCRIPT_TR.md",
+      "bayt": 18011,
+      "sha256": "b2fff538badcfc8ae70574db9699d7b8ad84769bd0987a7a7df490cd9719849d"
+    }
+  ]
+}

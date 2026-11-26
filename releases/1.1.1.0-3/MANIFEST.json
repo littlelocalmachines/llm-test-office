@@ -1,0 +1,35 @@
+{
+  "uretim": "2026-11-26T21:55:48+00:00",
+  "kunye": {
+    "release": "1.1.1.0-3",
+    "repository": "littlelocalmachines/llm-test-office",
+    "sealed_at": "2026-11-26T21:55:48+00:00"
+  },
+  "dosyalar": [
+    {
+      "yol": "FACTS.json",
+      "bayt": 52991,
+      "sha256": "ea175a1e2b63e7389edef1a731206536644af5200a3cf23114210de9f763e394"
+    },
+    {
+      "yol": "README.md",
+      "bayt": 3323,
+      "sha256": "696a0ee1fa5fe45f021ec289a25de4c2da4f8e8afc5db4088de55d9e427c598f"
+    },
+    {
+      "yol": "STERILIZATION.md",
+      "bayt": 259,
+      "sha256": "301cf89d5e73d5e499c22f1dec67a63b42e9a895cc3942329ee8e3d8fff101e6"
+    },
+    {
+      "yol": "TRANSCRIPT_EN.md",
+      "bayt": 12073,
+      "sha256": "3aae86c5392068f566b5598b0d0516ddf51f4aea0fadc7f4ae6377c992a0ceb6"
+    },
+    {
+      "yol": "TRANSCRIPT_TR.md",
+      "bayt": 12513,
+      "sha256": "0d2ea69eede1120d6a56a07560d6f84b9f60463c892d0de3a661f90a61bcc304"
+    }
+  ]
+}

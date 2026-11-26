@@ -1,0 +1,47 @@
+model,measure,value
+baseline,II_clean,142
+baseline,II_noisy,6
+baseline,I_clean,142
+baseline,I_noisy,55
+Qwen3.8 2B Distill,II_clean_v1,0
+Qwen3.8 2B Distill,II_clean_v1_flex,29
+Qwen3.8 2B Distill,II_clean_v1_p50,3.008
+Qwen3.8 2B Distill,II_noisy,0
+Qwen3.8 2B Distill,II_noisy_flex,10
+Qwen3.8 2B Distill,II_noisy_n,200
+Qwen3.8 2B Distill,II_noisy_p50,3.151
+Qwen3.8 2B Distill,I_clean_v1,0
+Qwen3.8 2B Distill,I_clean_v1_flex,125
+Qwen3.8 2B Distill,I_clean_v1_p50,1.07
+Qwen3.8 2B Distill,I_noisy,0
+Qwen3.8 2B Distill,I_noisy_flex,98
+Qwen3.8 2B Distill,I_noisy_n,200
+Qwen3.8 2B Distill,I_noisy_p50,0.777
+MiniCPM 5 2B,II_clean_v1,151
+MiniCPM 5 2B,II_clean_v1_flex,151
+MiniCPM 5 2B,II_clean_v1_p50,3.614
+MiniCPM 5 2B,II_noisy,35
+MiniCPM 5 2B,II_noisy_flex,35
+MiniCPM 5 2B,II_noisy_n,200
+MiniCPM 5 2B,II_noisy_p50,2.931
+MiniCPM 5 2B,I_clean_v1,198
+MiniCPM 5 2B,I_clean_v1_flex,198
+MiniCPM 5 2B,I_clean_v1_p50,0.901
+MiniCPM 5 2B,I_noisy,143
+MiniCPM 5 2B,I_noisy_flex,143
+MiniCPM 5 2B,I_noisy_n,200
+MiniCPM 5 2B,I_noisy_p50,0.715
+Qwen3.5 2B,II_clean_v1,88
+Qwen3.5 2B,II_clean_v1_flex,88
+Qwen3.5 2B,II_clean_v1_p50,3.806
+Qwen3.5 2B,II_noisy,31
+Qwen3.5 2B,II_noisy_flex,31
+Qwen3.5 2B,II_noisy_n,200
+Qwen3.5 2B,II_noisy_p50,3.343
+Qwen3.5 2B,I_clean_v1,192
+Qwen3.5 2B,I_clean_v1_flex,192
+Qwen3.5 2B,I_clean_v1_p50,1.199
+Qwen3.5 2B,I_noisy,144
+Qwen3.5 2B,I_noisy_flex,144
+Qwen3.5 2B,I_noisy_n,200
+Qwen3.5 2B,I_noisy_p50,0.83

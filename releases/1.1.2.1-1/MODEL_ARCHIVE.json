@@ -1,0 +1,63 @@
+{
+ "_aciklama": "Gemma 3 1B ağırlık arşivi — yerel sha256 programla hesaplandı, HF API'nin LFS oid'i ve depo commit'iyle karşılaştırıldı (Claude, 24.11.2026). Commit, karşılaştırma ANINDAKİ depo başıdır; indirme anındaki commit kaydı yoksa dosya sha'sı belirleyicidir.",
+ "olcum_ani": "2026-11-24T20:59:28",
+ "hepsi_tutuyor": true,
+ "agirliklar": [
+  {
+   "etiket": "QAT Q4_0",
+   "hf_depo": "lmstudio-community/gemma-3-1B-it-qat-GGUF",
+   "hf_commit": "c8ffb6497c1f3d54cb012c85b5ef3901fe6878e7",
+   "dosya": "gemma-3-1B-it-QAT-Q4_0.gguf",
+   "bayt": 720425472,
+   "sha256_yerel": "b25d35b00fe699ef52bf399fa579f2c56664897c013aeba2686965fdb6265f0f",
+   "sha256_hf_lfs": "b25d35b00fe699ef52bf399fa579f2c56664897c013aeba2686965fdb6265f0f",
+   "tutuyor": true,
+   "kullanim": "K1 nihai sınavı (T21, T23) — yerel LM Studio, llama.cpp Vulkan"
+  },
+  {
+   "etiket": "Q4_0",
+   "hf_depo": "bartowski/google_gemma-3-1b-it-GGUF",
+   "hf_commit": "116f76234503685a98f572982177b11d44ec8ff1",
+   "dosya": "google_gemma-3-1b-it-Q4_0.gguf",
+   "bayt": 721918720,
+   "sha256_yerel": "4c62ce8950bc6d5ba5124a70fc13ece971fabd4dc5705477f305a6c3eb6294cd",
+   "sha256_hf_lfs": "4c62ce8950bc6d5ba5124a70fc13ece971fabd4dc5705477f305a6c3eb6294cd",
+   "tutuyor": true,
+   "kullanim": "K5 ağırlık kıyası"
+  },
+  {
+   "etiket": "Q4_K_M",
+   "hf_depo": "ggml-org/gemma-3-1b-it-GGUF",
+   "hf_commit": "f9c28bcd85737ffc5aef028638d3341d49869c27",
+   "dosya": "gemma-3-1b-it-Q4_K_M.gguf",
+   "bayt": 806058240,
+   "sha256_yerel": "8ccc5cd1f1b3602548715ae25a66ed73fd5dc68a210412eea643eb20eb75a135",
+   "sha256_hf_lfs": "8ccc5cd1f1b3602548715ae25a66ed73fd5dc68a210412eea643eb20eb75a135",
+   "tutuyor": true,
+   "kullanim": "K5 ağırlık kıyası"
+  },
+  {
+   "etiket": "Q8_0",
+   "hf_depo": "ggml-org/gemma-3-1b-it-GGUF",
+   "hf_commit": "f9c28bcd85737ffc5aef028638d3341d49869c27",
+   "dosya": "gemma-3-1b-it-Q8_0.gguf",
+   "bayt": 1069306368,
+   "sha256_yerel": "b205840c5dcef55078e37d344677869a714ffd42a4ae448c48dcfb52e4bb10d5",
+   "sha256_hf_lfs": "b205840c5dcef55078e37d344677869a714ffd42a4ae448c48dcfb52e4bb10d5",
+   "tutuyor": true,
+   "kullanim": "K5 ağırlık kıyası · 1.1.1.0-2 yerel OCR hücreleri · 1.1.1.0-3 Colab (CUDA) okuyucu hücreleri"
+  },
+  {
+   "etiket": "F16",
+   "hf_depo": "ggml-org/gemma-3-1b-it-GGUF",
+   "hf_commit": "f9c28bcd85737ffc5aef028638d3341d49869c27",
+   "dosya": "gemma-3-1b-it-f16.gguf",
+   "bayt": 2006573568,
+   "sha256_yerel": "05bd381a5f45611ce53f4fdcc6641cf6cec68c3091d74e8a32ea591f062d3fc5",
+   "sha256_hf_lfs": "05bd381a5f45611ce53f4fdcc6641cf6cec68c3091d74e8a32ea591f062d3fc5",
+   "tutuyor": true,
+   "kullanim": "K5 ağırlık kıyası"
+  }
+ ],
+ "colab_notu": "1.1.1.0-3 Colab koşusunda Q8_0'ın yerelle aynı dosya olduğu /durum çıktısıyla sınandı (LTO_1.1.1.0-3_ARA_VL/URETIM_DEFTERI.md 'SHA kapısı' 4/4)."
+}

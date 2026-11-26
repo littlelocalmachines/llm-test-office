@@ -1,0 +1,16 @@
+{
+  "freetsa": {
+    "url": "https://freetsa.org/tsr",
+    "durum": 200,
+    "istek_ani": "2026-11-26T21:55:43+00:00",
+    "damga_zamani": "Nov 26 21:55:41 2026 GMT",
+    "dogrulandi": true
+  },
+  "digicert": {
+    "url": "http://timestamp.digicert.com",
+    "durum": 200,
+    "istek_ani": "2026-11-26T21:55:44+00:00",
+    "damga_zamani": "Nov 26 21:55:42 2026 GMT",
+    "dogrulandi": true
+  }
+}

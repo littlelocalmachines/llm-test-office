@@ -14,10 +14,15 @@ This repository holds everything behind the numbers in our videos: the test engi
 | [`1.1.1.1`](releases/1.1.1.1/) | [Common test, group 1](https://www.youtube.com/watch?v=BdjfpzVzEiw) | MiniCPM 5 1B, Gemma 3 1B, Llama 3.2 1B, SmolLM2 1.7B. Results, raw answers, engine, sealed TR transcript. |
 | [`1.1.1.2`](releases/1.1.1.2/) | [Common test, group 2](https://www.youtube.com/watch?v=f0iUbdaDWOo) | LFM2 1.2B, LFM2.5 1.2B, Qwen3 1.7B. Results, raw answers, engine. |
 | [`1.1.1.0-1`](releases/1.1.1.0-1/) | [Interim: LFM3 1.7B](https://www.youtube.com/watch?v=98IgNmR5VDo) | Liquid AI LFM3 1.7B on the common test. Results, raw answers, engine, EN + TR transcripts. |
+| [`1.1.1.3`](releases/1.1.1.3/) | [Common test, group 3](https://www.youtube.com/watch?v=OmNMHzXemNE) | Qwen3.8 2B Distill, MiniCPM 5 2B, Qwen3.5 2B. Results, raw answers, engine, EN + TR transcripts. |
+| [`1.1.1.4`](releases/1.1.1.4/) | [Common test, overall evaluation](https://www.youtube.com/watch?v=qVeImNuZ4VQ) | All eleven models on one table, read from the group releases (no new run). EN + TR transcripts. |
+| [`1.1.1.0-2`](releases/1.1.1.0-2/) | [Interim: OCR on real invoices](https://www.youtube.com/watch?v=A9zE7FKdSf8) | Does better OCR help small models on real scanned invoices? Aggregate results only (real documents are not shared), EN + TR transcripts. |
+| [`1.1.1.0-3`](releases/1.1.1.0-3/) | [Interim: vision-language models vs OCR](https://www.youtube.com/watch?v=FoDfn2-kAv0) | Six VL models up to 5B in front of three small readers on real invoices. Aggregate results only, EN + TR transcripts. |
+| [`1.1.2.1-1`](releases/1.1.2.1-1/) | [Custom test: Gemma 3 1B, part 1](https://www.youtube.com/watch?v=cAipizoqJAM) | Synthetic and real invoices, sealed test, five weight files. Aggregate results, model archive, EN + TR transcripts. |
 
 The prompt and scoring rules are also in plain text: [`docs/PROMPT.md`](docs/PROMPT.md), [`docs/SCORING.md`](docs/SCORING.md).
 
-Each test release folder has `README.md` (what the video found), `RESULTS.md` + `results.csv` (every number, computed from the data), `MODELS.json` (model files and their SHA-256), `HARDWARE.json`, `FACTS.json` (every number the video states), `RERUN.md` (how to run it yourself) and `package.zip`.
+Each common-test release folder (1.1.1.1–1.1.1.3, 1.1.1.0-1) has `README.md` (what the video found), `RESULTS.md` + `results.csv` (every number, computed from the data), `MODELS.json` (model files and their SHA-256), `HARDWARE.json`, `FACTS.json` (every number the video states), `RERUN.md` (how to run it yourself) and `package.zip`. Releases on real documents carry aggregate results only: the documents belong to their publishers and are not redistributed.
 
 ## `package.zip` and its password
 
