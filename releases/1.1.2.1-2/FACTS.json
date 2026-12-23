@@ -1,0 +1,2659 @@
+{
+ "on_kayit": {
+  "esik": 0.05
+ },
+ "ortam": {
+  "model_parametre_adet": 1000000000,
+  "dpi_varsayilan": 144,
+  "dpi_yuksek": 216
+ },
+ "kume": {
+  "t25_n": 300,
+  "t25_taninik": 150,
+  "t25_yeni": 150,
+  "gd_n": 261,
+  "taze_n": 200
+ },
+ "onceki_parca": {
+  "hazir_metin_dogru": 46,
+  "n": 300,
+  "oran": 0.153,
+  "yeni_yerlesim_oran": 0.093,
+  "okuma_payi_puan": 10
+ },
+ "muhurlu": {
+  "kurulumlar": {
+   "K1": {
+    "n": 300,
+    "kol_A": {
+     "dogru": 44,
+     "oran": 0.147,
+     "ci95_alt": 0.111,
+     "ci95_ust": 0.191,
+     "taninik_150": 22,
+     "yeni_150": 22
+    },
+    "kol_B": {
+     "dogru": 65,
+     "oran": 0.217,
+     "ci95_alt": 0.174,
+     "ci95_ust": 0.267,
+     "taninik_150": 29,
+     "yeni_150": 36
+    }
+   },
+   "K2": {
+    "n": 300,
+    "kol_A": {
+     "dogru": 78,
+     "oran": 0.26,
+     "ci95_alt": 0.214,
+     "ci95_ust": 0.312,
+     "taninik_150": 35,
+     "yeni_150": 43
+    },
+    "kol_B": {
+     "dogru": 108,
+     "oran": 0.36,
+     "ci95_alt": 0.308,
+     "ci95_ust": 0.416,
+     "taninik_150": 53,
+     "yeni_150": 55
+    }
+   },
+   "K3": {
+    "n": 300,
+    "kol_A": {
+     "dogru": 53,
+     "oran": 0.177,
+     "ci95_alt": 0.138,
+     "ci95_ust": 0.224,
+     "taninik_150": 21,
+     "yeni_150": 32
+    },
+    "kol_B": {
+     "dogru": 95,
+     "oran": 0.317,
+     "ci95_alt": 0.267,
+     "ci95_ust": 0.371,
+     "taninik_150": 44,
+     "yeni_150": 51
+    }
+   },
+   "K4a": {
+    "n": 300,
+    "kol_A": {
+     "dogru": 78,
+     "oran": 0.26,
+     "ci95_alt": 0.214,
+     "ci95_ust": 0.312,
+     "taninik_150": 35,
+     "yeni_150": 43
+    },
+    "kol_B": {
+     "dogru": 102,
+     "oran": 0.34,
+     "ci95_alt": 0.289,
+     "ci95_ust": 0.395,
+     "taninik_150": 52,
+     "yeni_150": 50
+    }
+   }
+  },
+  "olcutler": {
+   "ocr_kazanci": {
+    "tuttu": true,
+    "kazanilan": 51,
+    "bozulan": 8
+   },
+   "vl_okuyucu": {
+    "anlamli_fark": false,
+    "kazanilan": 23,
+    "bozulan": 36,
+    "p": 0.1175
+   },
+   "genelleme_tutan_hucre": 8,
+   "genelleme_hucre": 8,
+   "ikinci_goz": {
+    "n": 300,
+    "dogru": 71,
+    "isaretli": 185,
+    "sessiz_hata": 44,
+    "tek_okuyucu_sessiz_hata": 192,
+    "kurtarilan": 148,
+    "eklenen": 0,
+    "insana_giden_oran": 0.617,
+    "sessiz_hata_orani": 0.1467,
+    "tuttu": true
+   },
+   "yazilim_payi_tutan_kurulum": 4,
+   "yazilim_payi_kurulum": 4
+  },
+  "secim_gd261": {
+   "kol_b": {
+    "m1": 62,
+    "minicpm": 93,
+    "lfm3vl": 73,
+    "qwen35vl": 85,
+    "minicpm+lfm3vl": 105,
+    "minicpm+qwen35vl": 94,
+    "minicpm+m1": 96
+   },
+   "ikinci_goz": {
+    "minicpm×lfm3vl": {
+     "dogru": 59,
+     "isaretli": 149,
+     "sessiz_hata": 53
+    },
+    "minicpm×qwen35vl": {
+     "dogru": 62,
+     "isaretli": 147,
+     "sessiz_hata": 52
+    },
+    "minicpm×m1": {
+     "dogru": 45,
+     "isaretli": 178,
+     "sessiz_hata": 38
+    }
+   }
+  }
+ },
+ "bedel": {
+  "n_belge": 10,
+  "cihaz_cekirdek": 48,
+  "sn_ortanca": {
+   "minicpm@gpu": 0.72,
+   "lfm3vl@gpu": 1.42,
+   "qwen35vl@gpu": 1.93,
+   "gemma_m1@gpu": 0.12,
+   "gemma_minicpm@gpu": 0.11,
+   "minicpm@cpu": 10.77,
+   "lfm3vl@cpu": 15.13,
+   "qwen35vl@cpu": 32.15,
+   "gemma_m1@cpu": 1.08,
+   "gemma_minicpm@cpu": 0.94
+  },
+  "cpu_tepe_ram_mb": {
+   "minicpm": 3045,
+   "gemma_minicpm": 1587,
+   "qwen35vl": 4491,
+   "lfm3vl": 4031
+  }
+ },
+ "azami_arama": {
+  "kaynak_sayisi": 15,
+  "gd261_kol_b_tekli": {
+   "m1": 64,
+   "minicpm": 93,
+   "lfm3vl": 72,
+   "qwen35vl": 82,
+   "granite": 59,
+   "mage": 0,
+   "wevis2": 29,
+   "wevis4": 21,
+   "lighton3": 87,
+   "glm": 76,
+   "xiaomi": 43,
+   "doctr": 68,
+   "paddle": 83,
+   "mcpv47": 80,
+   "mcpv47x4": 83
+  },
+  "gd261_en_iyi_tekli_sirasi": [
+   "minicpm",
+   "lighton3",
+   "paddle",
+   "mcpv47x4",
+   "qwen35vl"
+  ],
+  "zincir": {
+   "adimlar": {
+    "kazanç": {
+     "dogru": 101,
+     "onceki": 93,
+     "kazanilan": 14,
+     "bozulan": 6
+    },
+    "plato": {
+     "dogru": 99,
+     "onceki": 101,
+     "kazanilan": 4,
+     "bozulan": 6
+    },
+    "gerileme": {
+     "dogru": 92,
+     "onceki": 99,
+     "kazanilan": 2,
+     "bozulan": 9
+    }
+   },
+   "adim_sayisi": 3,
+   "durdu": true
+  },
+  "cogunluk_gd261": {
+   "cogunluk_3": 104,
+   "cogunluk_5": 107,
+   "n": 261,
+   "kaynak_5": [
+    "minicpm",
+    "lighton3",
+    "paddle",
+    "mcpv47x4",
+    "qwen35vl"
+   ],
+   "ikinci_goz_minicpm_lighton3": 60
+  },
+  "taze200": {
+   "n": 200,
+   "tekli": {
+    "minicpm": 61,
+    "mcpv47x4": 62,
+    "minicpm_x3": 62,
+    "minicpm+lfm3vl": 60,
+    "lighton3": 62,
+    "paddle": 60,
+    "qwen35vl": 61
+   },
+   "gd261_dpi216": {
+    "minicpm_x3": 101,
+    "lighton3_x3": 82
+   },
+   "cogunluk_3": {
+    "dogru": 61,
+    "n": 200
+   },
+   "cogunluk_5": {
+    "dogru": 71,
+    "n": 200
+   }
+  },
+  "t25_teyit": {
+   "n": 300,
+   "hucreler": {
+    "m1": 65,
+    "minicpm": 108,
+    "minicpm+lfm3vl": 102,
+    "minicpm_x3": 99,
+    "lighton3": 94,
+    "paddle": 88,
+    "mcpv47x4": 106,
+    "qwen35vl": 95,
+    "cogunluk_3": 114,
+    "cogunluk_5": 129
+   },
+   "cogunluk_5": {
+    "dogru": 129,
+    "oran": 0.43,
+    "k2_ye_karsi_kazanilan": 31,
+    "k2_ye_karsi_bozulan": 10,
+    "p": 0.0015,
+    "k1_e_karsi_kazanilan": 66,
+    "k1_e_karsi_bozulan": 2
+   },
+   "cogunluk_3": {
+    "dogru": 114,
+    "k2_ye_karsi_p": 0.3075
+   },
+   "birlikte_k4a_k2_ye_karsi_p": 0.3269,
+   "dpi216_k2_ye_karsi_p": 0.0931,
+   "ikinci_goz_minicpm_lighton3": {
+    "dogru": 74,
+    "isaretli": 188,
+    "sessiz_hata": 38,
+    "n": 300
+   }
+  },
+  "turetilmis": {
+   "cogunluk_5_eksi_k2": 21,
+   "k2_oran": 0.36,
+   "cogunluk_5_oran": 0.43,
+   "cogunluk_5_yanlis": 171,
+   "cogunluk_5_k1_katsayisi": 1.98,
+   "zincir_kazanc": 8
+  },
+  "denenmeyen": [
+   "wevis <ref><box> etiket temizliği",
+   "VL'e kendi istemi",
+   "ince ayar",
+   "kusursuz metinle Gemma tavanı"
+  ]
+ },
+ "hata_anatomisi": {
+  "cogunluk_sirasi": [
+   "minicpm",
+   "lighton3",
+   "paddle",
+   "mcpv47x4",
+   "qwen35vl"
+  ],
+  "K1_hazir_metin": {
+   "n": 300,
+   "kati": 65,
+   "alan": {
+    "invoice_number": {
+     "dogru": 174,
+     "n": 262
+    },
+    "invoice_date": {
+     "dogru": 248,
+     "n": 289
+    },
+    "total_amount": {
+     "dogru": 213,
+     "n": 288
+    },
+    "seller_name": {
+     "dogru": 68,
+     "n": 221
+    }
+   },
+   "yerlesim": {
+    "g": {
+     "kati": 29,
+     "n": 150
+    },
+    "y": {
+     "kati": 36,
+     "n": 150
+    }
+   },
+   "tek_alan_eksik": {
+    "invoice_number": 33,
+    "seller_name": 85,
+    "total_amount": 20,
+    "invoice_date": 5
+   },
+   "tek_alan_duzelse_kati": {
+    "invoice_number": 98,
+    "invoice_date": 70,
+    "total_amount": 85,
+    "seller_name": 150
+   }
+  },
+  "K2_minicpm": {
+   "n": 300,
+   "kati": 108,
+   "alan": {
+    "invoice_number": {
+     "dogru": 215,
+     "n": 262
+    },
+    "invoice_date": {
+     "dogru": 246,
+     "n": 289
+    },
+    "total_amount": {
+     "dogru": 223,
+     "n": 288
+    },
+    "seller_name": {
+     "dogru": 89,
+     "n": 221
+    }
+   },
+   "yerlesim": {
+    "g": {
+     "kati": 53,
+     "n": 150
+    },
+    "y": {
+     "kati": 55,
+     "n": 150
+    }
+   },
+   "tek_alan_eksik": {
+    "invoice_number": 14,
+    "seller_name": 78,
+    "total_amount": 28,
+    "invoice_date": 5
+   },
+   "tek_alan_duzelse_kati": {
+    "invoice_number": 122,
+    "invoice_date": 113,
+    "total_amount": 136,
+    "seller_name": 186
+   }
+  },
+  "cogunluk_5": {
+   "n": 300,
+   "kati": 129,
+   "alan": {
+    "invoice_number": {
+     "dogru": 215,
+     "n": 262
+    },
+    "invoice_date": {
+     "dogru": 265,
+     "n": 289
+    },
+    "total_amount": {
+     "dogru": 235,
+     "n": 288
+    },
+    "seller_name": {
+     "dogru": 107,
+     "n": 221
+    }
+   },
+   "yerlesim": {
+    "g": {
+     "kati": 65,
+     "n": 150
+    },
+    "y": {
+     "kati": 64,
+     "n": 150
+    }
+   },
+   "tek_alan_eksik": {
+    "invoice_number": 19,
+    "seller_name": 74,
+    "total_amount": 23,
+    "invoice_date": 3
+   },
+   "tek_alan_duzelse_kati": {
+    "invoice_number": 148,
+    "invoice_date": 132,
+    "total_amount": 152,
+    "seller_name": 203
+   }
+  },
+  "satici_yanlis_turleri_cogunluk_5": {
+   "tum": {
+    "parca": 42,
+    "baska_ad": 50,
+    "yazim": 4,
+    "rakamli": 14,
+    "noktalama": 4
+   },
+   "tum_n": 114,
+   "yalniz_satici_yanlis_belgelerde": {
+    "yazim": 4,
+    "parca": 26,
+    "rakamli": 11,
+    "baska_ad": 31,
+    "noktalama": 2
+   },
+   "yalniz_satici_n": 74
+  }
+ },
+ "nihai_birinci_parca": {
+  "kaynaklar": {
+   "T21_SONUC.json": {
+    "icerik": {
+     "gercek": {
+      "gorulmus": {
+       "A": {
+        "kati": 25,
+        "n": 150,
+        "oran": 0.167,
+        "ci95": [
+         0.116,
+         0.234
+        ],
+        "kati_norm": 31,
+        "kati_metinde": 36
+       },
+       "B": {
+        "kati": 32,
+        "n": 150,
+        "oran": 0.213,
+        "ci95": [
+         0.155,
+         0.286
+        ],
+        "kati_norm": 32,
+        "kati_metinde": 51
+       },
+       "T_B": {
+        "kati": 9,
+        "n": 150,
+        "oran": 0.06,
+        "ci95": [
+         0.032,
+         0.11
+        ],
+        "kati_norm": 9,
+        "kati_metinde": 21
+       },
+       "B_dilim": {
+        "pif": {
+         "n": 75,
+         "kati": 7
+        },
+        "ucsf": {
+         "n": 75,
+         "kati": 25
+        }
+       },
+       "B_vs_TB": {
+        "n_esli": 150,
+        "kazanilan_b": 23,
+        "bozulan_c": 0,
+        "p": 0.0
+       }
+      },
+      "gorulmemis": {
+       "A": {
+        "kati": 15,
+        "n": 150,
+        "oran": 0.1,
+        "ci95": [
+         0.062,
+         0.158
+        ],
+        "kati_norm": 17,
+        "kati_metinde": 26
+       },
+       "B": {
+        "kati": 14,
+        "n": 150,
+        "oran": 0.093,
+        "ci95": [
+         0.056,
+         0.151
+        ],
+        "kati_norm": 14,
+        "kati_metinde": 27
+       },
+       "T_B": {
+        "kati": 1,
+        "n": 150,
+        "oran": 0.007,
+        "ci95": [
+         0.001,
+         0.037
+        ],
+        "kati_norm": 1,
+        "kati_metinde": 5
+       },
+       "B_dilim": {
+        "pif": {
+         "n": 75,
+         "kati": 4
+        },
+        "ucsf": {
+         "n": 75,
+         "kati": 10
+        }
+       },
+       "B_vs_TB": {
+        "n_esli": 150,
+        "kazanilan_b": 13,
+        "bozulan_c": 0,
+        "p": 0.0002
+       }
+      },
+      "toplam": {
+       "A": {
+        "kati": 40,
+        "n": 300,
+        "oran": 0.133,
+        "ci95": [
+         0.099,
+         0.176
+        ],
+        "kati_norm": 48,
+        "kati_metinde": 62
+       },
+       "B": {
+        "kati": 46,
+        "n": 300,
+        "oran": 0.153,
+        "ci95": [
+         0.117,
+         0.198
+        ],
+        "kati_norm": 46,
+        "kati_metinde": 78
+       },
+       "T_B": {
+        "kati": 10,
+        "n": 300,
+        "oran": 0.033,
+        "ci95": [
+         0.018,
+         0.06
+        ],
+        "kati_norm": 10,
+        "kati_metinde": 26
+       },
+       "B_vs_TB": {
+        "n_esli": 300,
+        "kazanilan_b": 36,
+        "bozulan_c": 0,
+        "p": 0.0
+       },
+       "B_dilim": {
+        "pif": {
+         "n": 150,
+         "kati": 11
+        },
+        "ucsf": {
+         "n": 150,
+         "kati": 35
+        }
+       }
+      }
+     },
+     "f1": {
+      "A": {
+       "kati": 56,
+       "n": 135,
+       "oran": 0.415,
+       "ci95": [
+        0.335,
+        0.499
+       ],
+       "kati_norm": 58,
+       "kati_metinde": 56
+      },
+      "B": {
+       "kati": 116,
+       "n": 135,
+       "oran": 0.859,
+       "ci95": [
+        0.791,
+        0.908
+       ],
+       "kati_norm": 116,
+       "kati_metinde": 116
+      },
+      "T_B": {
+       "kati": 17,
+       "n": 135,
+       "oran": 0.126,
+       "ci95": [
+        0.08,
+        0.192
+       ],
+       "kati_norm": 17,
+       "kati_metinde": 17
+      }
+     },
+     "sentetik": {
+      "to1": {
+       "A_ham": {
+        "kati": 175,
+        "n": 200,
+        "oran": 0.875,
+        "ci95": [
+         0.822,
+         0.914
+        ],
+        "kati_norm": 175,
+        "kati_metinde": 175
+       },
+       "A": {
+        "kati": 180,
+        "n": 200,
+        "oran": 0.9,
+        "ci95": [
+         0.851,
+         0.934
+        ],
+        "kati_norm": 180,
+        "kati_metinde": 180
+       },
+       "B": {
+        "kati": 200,
+        "n": 200,
+        "oran": 1.0,
+        "ci95": [
+         0.981,
+         1.0
+        ],
+        "kati_norm": 200,
+        "kati_metinde": 200
+       },
+       "T": {
+        "kati": 134,
+        "n": 200
+       }
+      },
+      "to1g": {
+       "A_ham": {
+        "kati": 132,
+        "n": 200,
+        "oran": 0.66,
+        "ci95": [
+         0.592,
+         0.722
+        ],
+        "kati_norm": 132,
+        "kati_metinde": 132
+       },
+       "A": {
+        "kati": 134,
+        "n": 200,
+        "oran": 0.67,
+        "ci95": [
+         0.602,
+         0.731
+        ],
+        "kati_norm": 134,
+        "kati_metinde": 134
+       },
+       "B": {
+        "kati": 197,
+        "n": 200,
+        "oran": 0.985,
+        "ci95": [
+         0.957,
+         0.995
+        ],
+        "kati_norm": 197,
+        "kati_metinde": 197
+       },
+       "T": {
+        "kati": 44,
+        "n": 200
+       }
+      },
+      "z5_to1": {
+       "A_ham": {
+        "kati": 71,
+        "n": 200,
+        "oran": 0.355,
+        "ci95": [
+         0.292,
+         0.423
+        ],
+        "kati_norm": 71,
+        "kati_metinde": 71
+       },
+       "A": {
+        "kati": 77,
+        "n": 200,
+        "oran": 0.385,
+        "ci95": [
+         0.32,
+         0.454
+        ],
+        "kati_norm": 77,
+        "kati_metinde": 77
+       },
+       "B": {
+        "kati": 180,
+        "n": 200,
+        "oran": 0.9,
+        "ci95": [
+         0.851,
+         0.934
+        ],
+        "kati_norm": 180,
+        "kati_metinde": 180
+       },
+       "T": {
+        "kati": 0,
+        "n": 200
+       }
+      },
+      "y5_to1": {
+       "A_ham": {
+        "kati": 6,
+        "n": 200,
+        "oran": 0.03,
+        "ci95": [
+         0.014,
+         0.064
+        ],
+        "kati_norm": 6,
+        "kati_metinde": 6
+       },
+       "A": {
+        "kati": 6,
+        "n": 200,
+        "oran": 0.03,
+        "ci95": [
+         0.014,
+         0.064
+        ],
+        "kati_norm": 6,
+        "kati_metinde": 6
+       },
+       "B": {
+        "kati": 187,
+        "n": 200,
+        "oran": 0.935,
+        "ci95": [
+         0.892,
+         0.962
+        ],
+        "kati_norm": 187,
+        "kati_metinde": 187
+       },
+       "T": {
+        "kati": 0,
+        "n": 200
+       }
+      }
+     },
+     "ii": {
+      "to2": {
+       "T": 134,
+       "v10+v5": {
+        "kati": 39,
+        "vs_T": {
+         "n_esli": 200,
+         "kazanilan_b": 15,
+         "bozulan_c": 110,
+         "p": 0.0
+        }
+       },
+       "v28+v6.1(aktarım)": {
+        "kati": 135,
+        "vs_T": {
+         "n_esli": 200,
+         "kazanilan_b": 47,
+         "bozulan_c": 46,
+         "p": 1.0
+        }
+       },
+       "v28+v6.1+ekler": {
+        "kati": 160,
+        "vs_T": {
+         "n_esli": 200,
+         "kazanilan_b": 55,
+         "bozulan_c": 29,
+         "p": 0.006
+        }
+       },
+       "v10 yalnız (biçim)": {
+        "kati": 23,
+        "vs_T": {
+         "n_esli": 200,
+         "kazanilan_b": 9,
+         "bozulan_c": 120,
+         "p": 0.0
+        }
+       }
+      },
+      "to2g": {
+       "T": 0,
+       "T_ocr": 7,
+       "v10+v5": {
+        "kati": 14,
+        "vs_T": {
+         "n_esli": 200,
+         "kazanilan_b": 14,
+         "bozulan_c": 7,
+         "p": 0.1892
+        }
+       },
+       "v10+v6.1(aktarım)": {
+        "kati": 67,
+        "vs_T": {
+         "n_esli": 200,
+         "kazanilan_b": 66,
+         "bozulan_c": 6,
+         "p": 0.0
+        }
+       },
+       "v10+v6.1+ekler": {
+        "kati": 89,
+        "vs_T": {
+         "n_esli": 200,
+         "kazanilan_b": 87,
+         "bozulan_c": 5,
+         "p": 0.0
+        }
+       },
+       "v10 yalnız (biçim)": {
+        "kati": 2,
+        "vs_T": {
+         "n_esli": 200,
+         "kazanilan_b": 2,
+         "bozulan_c": 7,
+         "p": 0.1797
+        }
+       }
+      }
+     },
+     "olcut": {
+      "1_genelleme": {
+       "tuttu": false
+      },
+      "2_gorulmemis": {
+       "tuttu": false
+      },
+      "3_model_katkisi": {
+       "tuttu": true
+      },
+      "4_f1": {
+       "tuttu": true
+      },
+      "5_sentetik": {
+       "tuttu": true
+      },
+      "6_ii_temiz": {
+       "tuttu": true
+      }
+     }
+    }
+   },
+   "T23_SONUC_kismi.json": {
+    "icerik": {
+     "A": {
+      "dogru_isaretli": 35,
+      "dogru_temiz": 11,
+      "yanlis_isaretli": 235,
+      "yanlis_temiz": 19,
+      "n": 300,
+      "temiz_dogrulugu": 0.367,
+      "inceleme_yuku": 0.9,
+      "yakalama": 0.925
+     },
+     "A_dilim": [
+      {
+       "dogru_isaretli": 23,
+       "dogru_temiz": 9,
+       "yanlis_isaretli": 108,
+       "yanlis_temiz": 10,
+       "n": 150,
+       "yakalama": 0.915,
+       "yanlis_alarm": 0.719,
+       "temiz_dogrulugu": 0.474,
+       "inceleme_yuku": 0.873,
+       "temiz_n": 19
+      },
+      {
+       "dogru_isaretli": 12,
+       "dogru_temiz": 2,
+       "yanlis_isaretli": 127,
+       "yanlis_temiz": 9,
+       "n": 150,
+       "yakalama": 0.934,
+       "yanlis_alarm": 0.857,
+       "temiz_dogrulugu": 0.182,
+       "inceleme_yuku": 0.927,
+       "temiz_n": 11
+      }
+     ],
+     "B1": {
+      "once": 160,
+      "sonra": 174,
+      "mcnemar": {
+       "n_esli": 200,
+       "kazanilan_b": 14,
+       "bozulan_c": 0,
+       "p": 0.0001
+      }
+     }
+    }
+   },
+   "T23_B1_SONUC.json": {
+    "icerik": {
+     "sinav1": {
+      "tohum": 2121,
+      "n": 200,
+      "ortak+ek": 160,
+      "ortak+ek+G2": 174,
+      "n_esli": 200,
+      "kazanilan_b": 14,
+      "bozulan_c": 0,
+      "p": 0.0001,
+      "B1_tuttu": true
+     },
+     "sinav2": {
+      "tohum": 3131,
+      "n": 200,
+      "ortak+ek": 156,
+      "ortak+ek+G2": 169,
+      "n_esli": 200,
+      "kazanilan_b": 13,
+      "bozulan_c": 0,
+      "p": 0.0002,
+      "B1_tuttu": true
+     },
+     "sinav2_rapor": {
+      "tohum": 3131,
+      "n": 200,
+      "ortak+ek": 66,
+      "ortak+ek+G2": 71,
+      "n_esli": 200,
+      "kazanilan_b": 5,
+      "bozulan_c": 0,
+      "p": 0.0625
+     },
+     "B1": true
+    }
+   },
+   "FCC_SONUC.json": {
+    "icerik": {
+     "n": 7,
+     "kosulan": 7,
+     "fatura": [
+      {
+       "T_B": false,
+       "A": false,
+       "B": false,
+       "B_alan": null
+      },
+      {
+       "T_B": false,
+       "A": false,
+       "B": false,
+       "B_alan": null
+      },
+      {
+       "T_B": false,
+       "A": false,
+       "B": false,
+       "B_alan": null
+      },
+      {
+       "T_B": false,
+       "A": false,
+       "B": false,
+       "B_alan": null
+      },
+      {
+       "T_B": false,
+       "A": false,
+       "B": false,
+       "B_alan": null
+      },
+      {
+       "T_B": false,
+       "A": false,
+       "B": false,
+       "B_alan": null
+      },
+      {
+       "T_B": false,
+       "A": false,
+       "B": false,
+       "B_alan": null
+      }
+     ],
+     "T_B": 0,
+     "A": 0,
+     "B": 0
+    }
+   },
+   "MANIFEST_NIHAI.json": {
+    "icerik": {
+     "dosya_sayisi": 397,
+     "dosyalar": {
+      "gemma3_1b/kosum/m_alan_alan__g1__3003.jsonl": {
+       "satir": 91
+      },
+      "gemma3_1b/kosum/m_alan_alan__to1__1001.jsonl": {
+       "satir": 100
+      },
+      "gemma3_1b/kosum/m_alinti__g1__3003.jsonl": {
+       "satir": 91
+      },
+      "gemma3_1b/kosum/m_alinti__to1__1001.jsonl": {
+       "satir": 100
+      },
+      "gemma3_1b/kosum/m_benzer__g1__3003.jsonl": {
+       "satir": 91
+      },
+      "gemma3_1b/kosum/m_benzer__to1__1001.jsonl": {
+       "satir": 100
+      },
+      "gemma3_1b/kosum/m_iki_adim__g1__3003.jsonl": {
+       "satir": 91
+      },
+      "gemma3_1b/kosum/m_iki_adim__to1__1001.jsonl": {
+       "satir": 100
+      },
+      "gemma3_1b/kosum/n_aday__gd1__2310.jsonl": {
+       "satir": 261
+      },
+      "gemma3_1b/kosum/n_aday__gd1_m1__2310.jsonl": {
+       "satir": 261
+      },
+      "gemma3_1b/kosum/n_aday__gs1g_m1__2310.jsonl": {
+       "satir": 150
+      },
+      "gemma3_1b/kosum/n_aday__gs1y_m1__2310.jsonl": {
+       "satir": 150
+      },
+      "gemma3_1b/kosum/n_alan__gd1__2310.jsonl": {
+       "satir": 261
+      },
+      "gemma3_1b/kosum/n_benzer__f1d__6006.jsonl": {
+       "satir": 129
+      },
+      "gemma3_1b/kosum/n_benzer__gd1__2310.jsonl": {
+       "satir": 261
+      },
+      "gemma3_1b/kosum/n_benzer__z5_to1__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/n_geri__gd1__2310.jsonl": {
+       "satir": 261
+      },
+      "gemma3_1b/kosum/n_geri__gd1_m1__2310.jsonl": {
+       "satir": 261
+      },
+      "gemma3_1b/kosum/n_kanit__f1d__6006.jsonl": {
+       "satir": 129
+      },
+      "gemma3_1b/kosum/n_kanit__gd1__2310.jsonl": {
+       "satir": 261
+      },
+      "gemma3_1b/kosum/n_kanit__z5_to1__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/n_ornek4__f1d__6006.jsonl": {
+       "satir": 129
+      },
+      "gemma3_1b/kosum/n_ornek4__gd1__2310.jsonl": {
+       "satir": 261
+      },
+      "gemma3_1b/kosum/n_ornek4__z5_to1__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/n_sema26__to1g__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/n_sema26__y5_to1__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/n_sema26__z5_to1__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/n_sema__gd1__2310.jsonl": {
+       "satir": 261
+      },
+      "gemma3_1b/kosum/n_sema__z5_to1__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/n_tanim__f1d__6006.jsonl": {
+       "satir": 129
+      },
+      "gemma3_1b/kosum/n_tanim__gd1__2310.jsonl": {
+       "satir": 261
+      },
+      "gemma3_1b/kosum/n_tanim__z5_to1__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/n_temiz2__f1d__6006.jsonl": {
+       "satir": 129
+      },
+      "gemma3_1b/kosum/n_temiz2__to1g__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/n_temiz2__y5_to1__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/n_temiz2__z5_to1__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/p01__to1__1001.jsonl": {
+       "satir": 100
+      },
+      "gemma3_1b/kosum/p02__to1__1001.jsonl": {
+       "satir": 100
+      },
+      "gemma3_1b/kosum/p03__to1__1001.jsonl": {
+       "satir": 100
+      },
+      "gemma3_1b/kosum/p04__to1__1001.jsonl": {
+       "satir": 100
+      },
+      "gemma3_1b/kosum/p05__to1__1001.jsonl": {
+       "satir": 100
+      },
+      "gemma3_1b/kosum/p06__to1__1001.jsonl": {
+       "satir": 100
+      },
+      "gemma3_1b/kosum/p07__to1__1001.jsonl": {
+       "satir": 100
+      },
+      "gemma3_1b/kosum/p08__to1__1001.jsonl": {
+       "satir": 100
+      },
+      "gemma3_1b/kosum/p09__to1__1001.jsonl": {
+       "satir": 100
+      },
+      "gemma3_1b/kosum/p10__to1__1001.jsonl": {
+       "satir": 100
+      },
+      "gemma3_1b/kosum/p11__to1__1001.jsonl": {
+       "satir": 100
+      },
+      "gemma3_1b/kosum/p12__to1__1001.jsonl": {
+       "satir": 100
+      },
+      "gemma3_1b/kosum/p13__to1__1001.jsonl": {
+       "satir": 100
+      },
+      "gemma3_1b/kosum/p14__to1__1001.jsonl": {
+       "satir": 100
+      },
+      "gemma3_1b/kosum/p15__to1__1001.jsonl": {
+       "satir": 100
+      },
+      "gemma3_1b/kosum/p16__to1__1001.jsonl": {
+       "satir": 100
+      },
+      "gemma3_1b/kosum/v0__edi__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v0__to1__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v0__to1g__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v0__to2__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v0__to2g__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v10__edi__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v10__edi__2002.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__edi__2727.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__edi__3003.jsonl": {
+       "satir": 300
+      },
+      "gemma3_1b/kosum/v10__edi__4004.jsonl": {
+       "satir": 300
+      },
+      "gemma3_1b/kosum/v10__edi__42.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__edi__8008.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__f1__6006.jsonl": {
+       "satir": 89
+      },
+      "gemma3_1b/kosum/v10__f1__777.jsonl": {
+       "satir": 20
+      },
+      "gemma3_1b/kosum/v10__f1d__6006.jsonl": {
+       "satir": 129
+      },
+      "gemma3_1b/kosum/v10__f1s__6006.jsonl": {
+       "satir": 135
+      },
+      "gemma3_1b/kosum/v10__fe_to1__3737.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__ft_to1__3737.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__g1__3003.jsonl": {
+       "satir": 91
+      },
+      "gemma3_1b/kosum/v10__g2__3003.jsonl": {
+       "satir": 157
+      },
+      "gemma3_1b/kosum/v10__gd1__2310.jsonl": {
+       "satir": 261
+      },
+      "gemma3_1b/kosum/v10__gd1_m1__2310.jsonl": {
+       "satir": 261
+      },
+      "gemma3_1b/kosum/v10__gd1_m1s__2310.jsonl": {
+       "satir": 261
+      },
+      "gemma3_1b/kosum/v10__gd1_m2__2310.jsonl": {
+       "satir": 261
+      },
+      "gemma3_1b/kosum/v10__gd1_w0__2310.jsonl": {
+       "satir": 261
+      },
+      "gemma3_1b/kosum/v10__gd1_w1__2310.jsonl": {
+       "satir": 261
+      },
+      "gemma3_1b/kosum/v10__gs1g_m1__2310.jsonl": {
+       "satir": 150
+      },
+      "gemma3_1b/kosum/v10__gs1y_m1__2310.jsonl": {
+       "satir": 150
+      },
+      "gemma3_1b/kosum/v10__sg00_to1__3737.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__sg03_to1__3737.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__sg06_to1__3737.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__sg12_to1__3737.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__sg18_to1__3737.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__sg25_to1__3737.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__sg35_to1__3737.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__sg50_to1__3737.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__sk01_to1__3737.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__sk01_to2__3737.jsonl": {
+       "satir": 100
+      },
+      "gemma3_1b/kosum/v10__sk02_to2__3737.jsonl": {
+       "satir": 100
+      },
+      "gemma3_1b/kosum/v10__sk03_to2__3737.jsonl": {
+       "satir": 100
+      },
+      "gemma3_1b/kosum/v10__sk04_to1__3737.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__sk05_to2__3737.jsonl": {
+       "satir": 100
+      },
+      "gemma3_1b/kosum/v10__sk08_to1__3737.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__sk08_to2__3737.jsonl": {
+       "satir": 100
+      },
+      "gemma3_1b/kosum/v10__sk11_to2__3737.jsonl": {
+       "satir": 100
+      },
+      "gemma3_1b/kosum/v10__sk14_to1__3737.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__sk14_to2__3737.jsonl": {
+       "satir": 100
+      },
+      "gemma3_1b/kosum/v10__to1__1001.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__to1__2002.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__to1__2121.jsonl": {
+       "satir": 868
+      },
+      "gemma3_1b/kosum/v10__to1__2727.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__to1__3003.jsonl": {
+       "satir": 300
+      },
+      "gemma3_1b/kosum/v10__to1__4004.jsonl": {
+       "satir": 300
+      },
+      "gemma3_1b/kosum/v10__to1__42.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__to1__7007.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__to1__8008.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__to1__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__to1g__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v10__to1g__2002.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__to1g__2121.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__to1g__2727.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__to1g__3003.jsonl": {
+       "satir": 300
+      },
+      "gemma3_1b/kosum/v10__to1g__4004.jsonl": {
+       "satir": 300
+      },
+      "gemma3_1b/kosum/v10__to1g__42.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__to1g__7007.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__to1g__8008.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__to1g__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__to2__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v10__to2__2002.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__to2__2121.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__to2__2727.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__to2__3003.jsonl": {
+       "satir": 300
+      },
+      "gemma3_1b/kosum/v10__to2__4004.jsonl": {
+       "satir": 300
+      },
+      "gemma3_1b/kosum/v10__to2__42.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__to2__8008.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__to2__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__to2g__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v10__to2g__2002.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__to2g__2121.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__to2g__2727.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__to2g__3003.jsonl": {
+       "satir": 300
+      },
+      "gemma3_1b/kosum/v10__to2g__4004.jsonl": {
+       "satir": 300
+      },
+      "gemma3_1b/kosum/v10__to2g__42.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__to2g__8008.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__to2g__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__y1_to1__1717.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__y1_to1__6006.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__y1_to1__9009.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__y1_to2__6006.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__y1_to2__9009.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__y2_to1__1717.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__y2_to1__6006.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__y2_to1__9009.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__y2_to2__6006.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__y2_to2__9009.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__y3_to1__1717.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__y3_to1__6006.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__y3_to1__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__y3_to1__9009.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__y3_to2__6006.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__y3_to2__9009.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__y4_to1__1717.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__y4_to1__6006.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__y4_to1__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__y4_to1__9009.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__y4_to2__6006.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__y4_to2__9009.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__y5_to1__1717.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__y5_to1__2121.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__y5_to1__6006.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__y5_to1__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__y5_to1__9009.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__y5_to2__6006.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__y5_to2__9009.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__z1_to1__1717.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__z1_to1__3737.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__z1_to1__5005.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__z1_to1__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__z1_to1__9009.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__z1_to2__5005.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__z2_to1__5005.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__z2_to2__5005.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__z3_to1__5005.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__z3_to2__5005.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__z4_to2__5005.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__z5_to1__1717.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__z5_to1__2121.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__z5_to1__5005.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__z5_to1__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__z5_to1__9009.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10__z5_to2__5005.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v10p1a__to1__3003.jsonl": {
+       "satir": 100
+      },
+      "gemma3_1b/kosum/v10p1b__to1__3003.jsonl": {
+       "satir": 100
+      },
+      "gemma3_1b/kosum/v10r__to1__3003.jsonl": {
+       "satir": 300
+      },
+      "gemma3_1b/kosum/v11__to1__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v11__to2__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v12__to1__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v12__to2__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v13__to1__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v13__to2__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v14__to1__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v14__to2__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v15__to1__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v15__to2__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v16__to1__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v16__to2__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v17__to1__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v17__to2__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v18__edi__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v18__edi__2002.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v18__edi__42.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v18__to1__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v18__to1__2002.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v18__to1__42.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v18__to1g__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v18__to1g__2002.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v18__to1g__42.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v18__to2__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v18__to2__2002.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v18__to2__42.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v18__to2g__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v18__to2g__2002.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v18__to2g__42.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v19__to1__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v19__to2__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v1__edi__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v1__to1__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v1__to1g__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v1__to2__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v1__to2g__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v20__to1__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v20__to2__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v21__to1__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v21__to2__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v22__to1__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v22__to2__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v24__to2__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v25__to2__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v26__sg03_to1__3737.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v26__sg06_to1__3737.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v26__sg12_to1__3737.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v26__sg18_to1__3737.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v26__sg25_to1__3737.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v26__sg35_to1__3737.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v26__sg50_to1__3737.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v26__to1g__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v26__to1g__2002.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v26__to1g__2121.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v26__to1g__2727.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v26__to1g__3003.jsonl": {
+       "satir": 300
+      },
+      "gemma3_1b/kosum/v26__to1g__4004.jsonl": {
+       "satir": 300
+      },
+      "gemma3_1b/kosum/v26__to1g__42.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v26__to1g__7007.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v26__to1g__8008.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v26__to1g__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v26__to2g__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v26__to2g__2002.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v26__to2g__2727.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v26__to2g__3003.jsonl": {
+       "satir": 300
+      },
+      "gemma3_1b/kosum/v26__to2g__4004.jsonl": {
+       "satir": 300
+      },
+      "gemma3_1b/kosum/v26__to2g__42.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v26__to2g__8008.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v26__y5_to1__1717.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v26__y5_to1__2121.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v26__y5_to1__6006.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v26__y5_to1__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v26__y5_to1__9009.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v26__y5_to2__6006.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v26__y5_to2__9009.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v26__z2_to1__5005.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v26__z2_to2__5005.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v26__z3_to1__5005.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v26__z3_to2__5005.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v26__z5_to1__1717.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v26__z5_to1__2121.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v26__z5_to1__5005.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v26__z5_to1__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v26__z5_to1__9009.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v26__z5_to2__5005.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v27__to1g__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v27__to2g__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v28__to2__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v28__to2__2121.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v28__to2__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v28__to2g__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v28__to2g__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v29__to1__1001.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v2__to1__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v2__to2__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v2__to2g__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v30__to1__1001.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v31__to1__1001.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v31__y5_to1__6006.jsonl": {
+       "satir": 100
+      },
+      "gemma3_1b/kosum/v31__z5_to1__5005.jsonl": {
+       "satir": 100
+      },
+      "gemma3_1b/kosum/v32__to1__1001.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v33__to1__1001.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v33__y5_to1__6006.jsonl": {
+       "satir": 100
+      },
+      "gemma3_1b/kosum/v34__to1__1001.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b/kosum/v3__to1__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v3__to2__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v3__to2g__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v4__to1__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v4__to2__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v5__to2__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v60__f1__6006.jsonl": {
+       "satir": 89
+      },
+      "gemma3_1b/kosum/v61__f1__6006.jsonl": {
+       "satir": 89
+      },
+      "gemma3_1b/kosum/v62__f1__6006.jsonl": {
+       "satir": 89
+      },
+      "gemma3_1b/kosum/v6__to2__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v7__to1__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v7__to2__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v8__to1__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v8__to2__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v9__to1__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b/kosum/v9__to2__1001.jsonl": {
+       "satir": 60
+      },
+      "gemma3_1b_f16/kosum/v10__f1d__6006.jsonl": {
+       "satir": 129
+      },
+      "gemma3_1b_f16/kosum/v10__g1__3003.jsonl": {
+       "satir": 91
+      },
+      "gemma3_1b_f16/kosum/v10__g2__3003.jsonl": {
+       "satir": 157
+      },
+      "gemma3_1b_f16/kosum/v10__gd1__2310.jsonl": {
+       "satir": 261
+      },
+      "gemma3_1b_f16/kosum/v10__gd1_m1__2310.jsonl": {
+       "satir": 261
+      },
+      "gemma3_1b_f16/kosum/v10__to1__42.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b_f16/kosum/v10__to1__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b_f16/kosum/v10__to1g__42.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b_f16/kosum/v10__to1g__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b_f16/kosum/v10__to2__42.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b_f16/kosum/v10__to2__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b_f16/kosum/v10__to2g__42.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b_f16/kosum/v10__y3_to1__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b_f16/kosum/v10__y4_to1__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b_f16/kosum/v10__y5_to1__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b_f16/kosum/v10__z1_to1__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b_f16/kosum/v10__z5_to1__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b_f16/kosum/v26__to1g__42.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b_f16/kosum/v26__to1g__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b_f16/kosum/v26__to2g__42.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b_f16/kosum/v26__y5_to1__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b_f16/kosum/v26__z5_to1__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b_hiz_f16/kosum/v10__gd1_m1__2310.jsonl": {
+       "satir": 100
+      },
+      "gemma3_1b_hiz_f16/kosum/v10__to1__8118.jsonl": {
+       "satir": 100
+      },
+      "gemma3_1b_hiz_q4/kosum/v10__gd1_m1__2310.jsonl": {
+       "satir": 100
+      },
+      "gemma3_1b_hiz_q4/kosum/v10__to1__8118.jsonl": {
+       "satir": 100
+      },
+      "gemma3_1b_hiz_q8/kosum/v10__gd1_m1__2310.jsonl": {
+       "satir": 100
+      },
+      "gemma3_1b_hiz_q8/kosum/v10__to1__8118.jsonl": {
+       "satir": 100
+      },
+      "gemma3_1b_q4/kosum/v10__g1__3003.jsonl": {
+       "satir": 91
+      },
+      "gemma3_1b_q4/kosum/v10__g2__3003.jsonl": {
+       "satir": 157
+      },
+      "gemma3_1b_q4/kosum/v10__to1__42.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b_q4/kosum/v10__to1__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b_q4/kosum/v10__to1g__42.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b_q4/kosum/v10__to1g__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b_q4/kosum/v10__to2__42.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b_q4/kosum/v10__to2__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b_q4/kosum/v10__to2g__42.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b_q4/kosum/v10__y3_to1__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b_q4/kosum/v10__y4_to1__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b_q4/kosum/v10__y5_to1__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b_q4/kosum/v10__z1_to1__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b_q4/kosum/v10__z5_to1__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b_q4/kosum/v26__to1g__42.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b_q4/kosum/v26__to1g__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b_q4/kosum/v26__to2g__42.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b_q4/kosum/v26__y5_to1__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b_q4/kosum/v26__z5_to1__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b_q8/kosum/v10__f1d__6006.jsonl": {
+       "satir": 129
+      },
+      "gemma3_1b_q8/kosum/v10__g1__3003.jsonl": {
+       "satir": 91
+      },
+      "gemma3_1b_q8/kosum/v10__g2__3003.jsonl": {
+       "satir": 157
+      },
+      "gemma3_1b_q8/kosum/v10__gd1__2310.jsonl": {
+       "satir": 261
+      },
+      "gemma3_1b_q8/kosum/v10__gd1_m1__2310.jsonl": {
+       "satir": 261
+      },
+      "gemma3_1b_q8/kosum/v10__to1__42.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b_q8/kosum/v10__to1__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b_q8/kosum/v10__to1g__42.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b_q8/kosum/v10__to1g__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b_q8/kosum/v10__to2__42.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b_q8/kosum/v10__to2__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b_q8/kosum/v10__to2g__42.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b_q8/kosum/v10__y3_to1__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b_q8/kosum/v10__y4_to1__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b_q8/kosum/v10__y5_to1__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b_q8/kosum/v10__z1_to1__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b_q8/kosum/v10__z5_to1__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b_q8/kosum/v26__to1g__42.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b_q8/kosum/v26__to1g__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b_q8/kosum/v26__to2g__42.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b_q8/kosum/v26__y5_to1__8118.jsonl": {
+       "satir": 200
+      },
+      "gemma3_1b_q8/kosum/v26__z5_to1__8118.jsonl": {
+       "satir": 200
+      }
+     }
+    }
+   }
+  }
+ },
+ "nihai_deneyler": {
+  "D18": {
+   "sonuc": {
+    "to1": {
+     "A": 52,
+     "B": 52
+    },
+    "to2": {
+     "A": 4,
+     "B": 13
+    },
+    "p50_sn": [
+     15.3,
+     18.8
+    ]
+   }
+  },
+  "D23": {
+   "sonuc": {
+    "to2": {
+     "A": 5,
+     "B": 11,
+     "p50_sn": 8.84,
+     "jt_cikis": 923
+    }
+   }
+  },
+  "D28": {
+   "sonuc": {
+    "v10": 163,
+    "v29": 129,
+    "v30": 131,
+    "v31": 101,
+    "v32": 136,
+    "v33": 132,
+    "v34": 87,
+    "ort_digerleri": 119.3
+   }
+  },
+  "D29": {
+   "sonuc": {
+    "p01..p16": [
+     72,
+     68,
+     65,
+     63,
+     68,
+     60,
+     56,
+     46,
+     49,
+     64,
+     59,
+     62,
+     75,
+     57,
+     64,
+     60
+    ],
+    "ort": 61.75,
+    "v10_ilk100": 83
+   }
+  },
+  "D53": {
+   "sonuc": {
+    "KolB_M0": 49,
+    "KolB_M1": 55,
+    "KolB_M2": 80,
+    "KolB_M2_norm": 84,
+    "KolA_M0": 37,
+    "KolA_M1": 48,
+    "KolA_M2": 62,
+    "p_M2_M0_B": 0.0003,
+    "p_M1_M0_B": 0.4885
+   }
+  }
+ },
+ "anatomi_turetilmis": {
+  "invoice_number_yuzde": 82.1,
+  "invoice_date_yuzde": 91.7,
+  "total_amount_yuzde": 81.6,
+  "seller_name_yuzde": 48.4,
+  "pif_K1_hazir_metin_yuzde": 7.4,
+  "ucsf_K1_hazir_metin_yuzde": 28.2,
+  "pif_cogunluk_5_yuzde": 33.0,
+  "ucsf_cogunluk_5_yuzde": 47.6,
+  "invoice_number_oran": 0.821,
+  "invoice_date_oran": 0.917,
+  "total_amount_oran": 0.816,
+  "seller_name_oran": 0.484,
+  "pif_K1_hazir_metin_oran": 0.074,
+  "ucsf_K1_hazir_metin_oran": 0.282,
+  "pif_cogunluk_5_oran": 0.33,
+  "ucsf_cogunluk_5_oran": 0.476,
+  "D53_M0_kolB_oran": 0.188,
+  "D65_W1_kolB": 34,
+  "D65_W0_kolB": 28,
+  "D28_ornek_cifti_alt_oran": 0.44,
+  "D28_ornek_cifti_ust_oran": 0.82,
+  "satici_duzelse_oran": 0.677,
+  "D53_hata_dokumu": {
+   "yanlis_alan": 408,
+   "yanlis_aday": 252,
+   "ocr_kaybi": 73,
+   "uydurma": 59,
+   "aliciyi_satici_sanma": 11
+  },
+  "satici_alan_oran": 0.48,
+  "tek_alan_yanlis_toplam": 119,
+  "satici_duzelse_kati": 203,
+  "satici_duzelse_yuzde": 67.7,
+  "yakin_iska_yalniz_satici": 32,
+  "baska_varlik_yalniz_satici": 42,
+  "yanlis_kati": 171,
+  "baska_kurum_kisi_yalniz_satici": 31,
+  "adres_telefon_yalniz_satici": 11
+ },
+ "ek2": {
+  "gd_anatomi": {
+   "cogunluk_5": 107,
+   "n": 261,
+   "yanlis": 154,
+   "tek_alan": {
+    "total_amount": 20,
+    "invoice_number": 21,
+    "invoice_date": 9,
+    "seller_name": 61
+   },
+   "tek_alan_toplam": 111,
+   "satici_alan": {
+    "dogru": 92,
+    "n": 187
+   },
+   "satici_yuzde": 49.2,
+   "satici_turleri_tek_alan": {
+    "baska_ad": 36,
+    "parca": 18,
+    "yazim": 3,
+    "noktalama": 1,
+    "rakamli": 3
+   },
+   "satici_yanlis_tum": 95,
+   "dogru_ad_bes_okuyucudan_birinde": 30,
+   "dogru_ad_tek_alanda": 18,
+   "satici_yanlis_ornek": 95,
+   "tek_alan_satici_ornek": 61,
+   "okuyucu_alan": {
+    "m1": {
+     "kati": 64,
+     "n": 261,
+     "alan": {
+      "invoice_number": 147,
+      "invoice_date": 209,
+      "total_amount": 180,
+      "seller_name": 64
+     }
+    },
+    "minicpm": {
+     "kati": 93,
+     "n": 261,
+     "alan": {
+      "invoice_number": 185,
+      "invoice_date": 212,
+      "total_amount": 194,
+      "seller_name": 80
+     }
+    },
+    "lighton3": {
+     "kati": 87,
+     "n": 261,
+     "alan": {
+      "invoice_number": 161,
+      "invoice_date": 208,
+      "total_amount": 197,
+      "seller_name": 81
+     }
+    },
+    "paddle": {
+     "kati": 83,
+     "n": 261,
+     "alan": {
+      "invoice_number": 165,
+      "invoice_date": 212,
+      "total_amount": 189,
+      "seller_name": 72
+     }
+    },
+    "mcpv47x4": {
+     "kati": 83,
+     "n": 261,
+     "alan": {
+      "invoice_number": 172,
+      "invoice_date": 214,
+      "total_amount": 191,
+      "seller_name": 73
+     }
+    },
+    "qwen35vl": {
+     "kati": 82,
+     "n": 261,
+     "alan": {
+      "invoice_number": 170,
+      "invoice_date": 214,
+      "total_amount": 184,
+      "seller_name": 85
+     }
+    }
+   }
+  },
+  "taze_anatomi": {
+   "cogunluk_5": 71,
+   "n": 200,
+   "tek_alan_satici": 59
+  },
+  "zincir_gd": [
+   {
+    "dogru": 107,
+    "satici_dogru": 92
+   },
+   {
+    "dogru": 108,
+    "satici_dogru": 95
+   },
+   {
+    "dogru": 113,
+    "satici_dogru": 101
+   },
+   {
+    "dogru": 114,
+    "satici_dogru": 107
+   }
+  ],
+  "bilgi_gd": {
+   "S1": {
+    "dogru": 108,
+    "satici_dogru": 95,
+    "kazanilan": 1,
+    "bozulan": 0,
+    "p": 1.0
+   },
+   "S1+S2": {
+    "dogru": 113,
+    "satici_dogru": 101,
+    "kazanilan": 7,
+    "bozulan": 1,
+    "p": 0.0703
+   },
+   "S1+S2+S3": {
+    "dogru": 100,
+    "satici_dogru": 77,
+    "kazanilan": 7,
+    "bozulan": 14,
+    "p": 0.1892
+   },
+   "S1+S2+S4": {
+    "dogru": 113,
+    "satici_dogru": 106,
+    "kazanilan": 7,
+    "bozulan": 1,
+    "p": 0.0703
+   },
+   "S3": {
+    "dogru": 95,
+    "satici_dogru": 71,
+    "kazanilan": 2,
+    "bozulan": 14,
+    "p": 0.0042
+   },
+   "S4": {
+    "dogru": 107,
+    "satici_dogru": 97,
+    "kazanilan": 1,
+    "bozulan": 1,
+    "p": 1.0
+   },
+   "S1+S2+S5": {
+    "dogru": 114,
+    "satici_dogru": 107,
+    "kazanilan": 9,
+    "bozulan": 2,
+    "p": 0.0654
+   }
+  },
+  "bilgi_taze": {
+   "S1": {
+    "dogru": 73,
+    "satici_dogru": 74,
+    "kazanilan": 2,
+    "bozulan": 0,
+    "p": 0.5
+   },
+   "S1+S2": {
+    "dogru": 79,
+    "satici_dogru": 82,
+    "kazanilan": 9,
+    "bozulan": 1,
+    "p": 0.0215
+   },
+   "S1+S2+S3": {
+    "dogru": 64,
+    "satici_dogru": 62,
+    "kazanilan": 4,
+    "bozulan": 11,
+    "p": 0.1185
+   },
+   "S1+S2+S4": {
+    "dogru": 78,
+    "satici_dogru": 81,
+    "kazanilan": 9,
+    "bozulan": 2,
+    "p": 0.0654
+   },
+   "S3": {
+    "dogru": 64,
+    "satici_dogru": 59,
+    "kazanilan": 3,
+    "bozulan": 10,
+    "p": 0.0923
+   },
+   "S4": {
+    "dogru": 72,
+    "satici_dogru": 72,
+    "kazanilan": 3,
+    "bozulan": 2,
+    "p": 1.0
+   },
+   "S1+S2+S5": {
+    "dogru": 78,
+    "satici_dogru": 81,
+    "kazanilan": 11,
+    "bozulan": 4,
+    "p": 0.1185
+   }
+  },
+  "t25_sapma": {
+   "taban": 129,
+   "dogru": 134,
+   "n": 300,
+   "kazanilan": 7,
+   "bozulan": 2,
+   "p": 0.1797,
+   "satici_taban": 107,
+   "satici_dogru": 118,
+   "gevsek": 139,
+   "gevsek_taban": 133,
+   "satici_n": 221,
+   "satici_yuzde": 53.4,
+   "satici_fark": 11,
+   "yuzde": 44.7,
+   "fark": 5
+  },
+  "s5_konum": {
+   "gd": {
+    "cagri": 130,
+    "ilk_aday": 104,
+    "cozulemeyen": 0,
+    "hata": 0,
+    "aday_sayisi_ortalama": 2.61
+   },
+   "tz": {
+    "cagri": 112,
+    "ilk_aday": 91,
+    "cozulemeyen": 0,
+    "hata": 0,
+    "aday_sayisi_ortalama": 2.66
+   }
+  },
+  "s5_ilk_aday_yuzde": {
+   "gd": 80.0,
+   "tz": 81.3
+  },
+  "m2_tavan": {
+   "dogru": 94,
+   "n": 300,
+   "yuzde": 31.3,
+   "satici": {
+    "dogru": 105,
+    "n": 221
+   },
+   "satici_yuzde": 47.5,
+   "numara": {
+    "dogru": 176,
+    "n": 262
+   },
+   "tek_alan": {
+    "seller_name": 68,
+    "invoice_number": 44,
+    "total_amount": 19,
+    "invoice_date": 5
+   },
+   "m1": 65,
+   "k2": 108,
+   "cogunluk_5": 129,
+   "m1e_karsi": {
+    "n_esli": 300,
+    "kazanilan_b": 36,
+    "bozulan_c": 7,
+    "p": 0.0
+   },
+   "cogunluga_karsi": {
+    "n_esli": 300,
+    "kazanilan_b": 20,
+    "bozulan_c": 55,
+    "p": 0.0001
+   },
+   "k2ye_karsi": {
+    "n_esli": 300,
+    "kazanilan_b": 24,
+    "bozulan_c": 38,
+    "p": 0.098
+   },
+   "m2_eksi_m1": 29
+  }
+ },
+ "kendi_hatalarimiz": {
+  "taze_yanlis_klasor_ilk": 0,
+  "taze_dogru_klasor": 71,
+  "taze_n": 200,
+  "yeniden_okunan_minicpm": 17,
+  "ek1_hazir_metin_once": 62,
+  "ek1_hazir_metin_sonra": 64,
+  "ek1_minicpm_once": 93,
+  "ek1_minicpm_sonra": 93
+ },
+ "merdiven": {
+  "m1": {
+   "yalniz_model": 27,
+   "duzeltme_yazilimi": 44,
+   "aday_listesi_katmansiz": 47,
+   "aday_listesi_ve_yazilim": 65
+  },
+  "minicpm": {
+   "yalniz_model": 54,
+   "duzeltme_yazilimi": 78,
+   "aday_listesi_katmansiz": 77,
+   "aday_listesi_ve_yazilim": 108
+  },
+  "n": 300,
+  "katsayi_134_27": 4.96,
+  "yuzde": {
+   "m1_yalniz_model": 9.0,
+   "m1_duzeltme_yazilimi": 14.7,
+   "m1_aday_listesi_katmansiz": 15.7,
+   "m1_aday_listesi_ve_yazilim": 21.7,
+   "minicpm_yalniz_model": 18.0,
+   "minicpm_duzeltme_yazilimi": 26.0,
+   "minicpm_aday_listesi_katmansiz": 25.7,
+   "minicpm_aday_listesi_ve_yazilim": 36.0
+  }
+ }
+}

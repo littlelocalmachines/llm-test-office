@@ -1,0 +1,15 @@
+{
+  "uretim": "2026-12-23T00:49:28+00:00",
+  "kunye": {
+    "release": "seal-en",
+    "repository": "littlelocalmachines/llm-test-office",
+    "sealed_at": "2026-12-23T00:49:28+00:00"
+  },
+  "dosyalar": [
+    {
+      "yol": "TRANSCRIPT_EN.md",
+      "bayt": 13741,
+      "sha256": "2554285e9fff88563b6890548bf3958e9bf6a9062e1d9e52b3c332c24a88f4af"
+    }
+  ]
+}

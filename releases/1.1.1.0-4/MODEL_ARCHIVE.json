@@ -1,0 +1,20 @@
+{
+ "model": "openbmb/MiniCPM-V-4.7-1B",
+ "hf_repository": "openbmb/MiniCPM-V-4.7-1B-gguf",
+ "hf_commit": "e81247fa2eac0d99e43aeac55da199221959af15",
+ "license": "apache-2.0",
+ "files": [
+  {
+   "file": "MiniCPM-V-4_7-1B-Q8_0.gguf",
+   "bytes": 1081517920,
+   "sha256": "32322779352e9c6e7b9748ecbf62c9b8a6570bb8630fa4dddb9d0394528ea7fa",
+   "matches_hf_lfs": true
+  },
+  {
+   "file": "mmproj-model-f16.gguf",
+   "bytes": 1110117984,
+   "sha256": "fb9cc047a3cdad5317fd8433a4aeda2d22f00f02ca4bd93b34ad84165b25a900",
+   "matches_hf_lfs": true
+  }
+ ]
+}
