@@ -1,0 +1,220 @@
+{
+  "release": "1.1.2.2",
+  "model": "MiniCPM5 1B (GGUF, 8-bit, no fine-tuning)",
+  "rule": "an invoice counts only when all four asked fields are right",
+  "sealed_real_scans": {
+    "model_alone": {
+      "right": 23,
+      "of": 300,
+      "layouts_seen_before_150": 14,
+      "new_layouts_150": 9,
+      "fields_right_of_asked": {
+        "invoice_number": [
+          192,
+          262
+        ],
+        "invoice_date": [
+          216,
+          289
+        ],
+        "total_amount": [
+          164,
+          288
+        ],
+        "seller_name": [
+          56,
+          221
+        ]
+      }
+    },
+    "plus_software_ready_made_text": {
+      "right": 70,
+      "of": 300,
+      "layouts_seen_before_150": 36,
+      "new_layouts_150": 34,
+      "fields_right_of_asked": {
+        "invoice_number": [
+          186,
+          262
+        ],
+        "invoice_date": [
+          247,
+          289
+        ],
+        "total_amount": [
+          202,
+          288
+        ],
+        "seller_name": [
+          77,
+          221
+        ]
+      }
+    },
+    "plus_reader_chosen_on_practice_set": {
+      "right": 89,
+      "of": 300,
+      "layouts_seen_before_150": 45,
+      "new_layouts_150": 44,
+      "fields_right_of_asked": {
+        "invoice_number": [
+          207,
+          262
+        ],
+        "invoice_date": [
+          255,
+          289
+        ],
+        "total_amount": [
+          224,
+          288
+        ],
+        "seller_name": [
+          84,
+          221
+        ]
+      }
+    },
+    "plus_vote_of_nine_readings": {
+      "right": 107,
+      "of": 300,
+      "layouts_seen_before_150": 53,
+      "new_layouts_150": 54,
+      "fields_right_of_asked": {
+        "invoice_number": [
+          213,
+          262
+        ],
+        "invoice_date": [
+          268,
+          289
+        ],
+        "total_amount": [
+          224,
+          288
+        ],
+        "seller_name": [
+          99,
+          221
+        ]
+      }
+    },
+    "human_corrected_text_single_reading": {
+      "right": 97,
+      "of": 300,
+      "layouts_seen_before_150": 52,
+      "new_layouts_150": 45,
+      "fields_right_of_asked": {
+        "invoice_number": [
+          188,
+          262
+        ],
+        "invoice_date": [
+          256,
+          289
+        ],
+        "total_amount": [
+          227,
+          288
+        ],
+        "seller_name": [
+          112,
+          221
+        ]
+      }
+    },
+    "comparisons": {
+      "software_vs_vote_primary": {
+        "fixed": 45,
+        "broken": 8,
+        "mcnemar_p": "<0.0001"
+      },
+      "software_vs_chosen_reader": {
+        "fixed": 45,
+        "broken": 26,
+        "mcnemar_p": 0.0319
+      },
+      "chosen_reader_vs_vote": {
+        "fixed": 29,
+        "broken": 11,
+        "mcnemar_p": 0.0064
+      }
+    },
+    "each_reader_alone_with_software": {
+      "minicpm_x3": 89,
+      "qwen35vl": 88,
+      "minicpm": 85,
+      "paddle": 80,
+      "doctr": 80,
+      "m1": 70,
+      "lfm3vl": 95,
+      "glm": 82,
+      "mcpv47": 84
+    },
+    "software_without_model": 1
+  },
+  "fresh_check_200_real_scans": {
+    "ready_made_text": 46,
+    "chosen_reader": 54,
+    "vote_of_nine": 73
+  },
+  "ceiling": {
+    "right_value_exists_in_some_answer": 195,
+    "of": 300
+  },
+  "practice_set_261": {
+    "single_readers": {
+      "minicpm_x3": 87,
+      "qwen35vl": 85,
+      "minicpm": 82,
+      "paddle": 82,
+      "doctr": 76,
+      "m1": 75,
+      "lfm3vl": 74,
+      "glm": 73,
+      "mcpv47": 66,
+      "mcpv47x4": 66,
+      "lighton3": 63,
+      "xiaomi": 43
+    },
+    "vote_by_number_of_readings": {
+      "3": 86,
+      "5": 91,
+      "7": 97,
+      "9": 106,
+      "11": 99
+    },
+    "seller_software_added": 105,
+    "second_question_added": 105,
+    "model_file": {
+      "8_bit": 75,
+      "smallest_4_bit": 65
+    }
+  },
+  "synthetic_invoices_sealed": {
+    "clean_200": {
+      "software_alone": 134,
+      "model_alone": 186,
+      "with_software": 195
+    },
+    "simulated_scan_damage_200": {
+      "model_alone": 135,
+      "with_software": 191
+    },
+    "cluttered_and_damaged_200": {
+      "model_alone": 84,
+      "with_software": 149
+    },
+    "whole_invoice_every_line_200": {
+      "model_alone": 90,
+      "with_software": 180
+    },
+    "many_templates_135": {
+      "model_alone": 129,
+      "with_software": 130
+    }
+  },
+  "long_broadcast_invoices_7": {
+    "right": 0
+  }
+}

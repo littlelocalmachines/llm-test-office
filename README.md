@@ -21,6 +21,7 @@ This repository holds everything behind the numbers in our videos: the test engi
 | [`1.1.1.0-4`](releases/1.1.1.0-4/) | [Interim: MiniCPM-V 4.7 1B vs OCR](https://www.youtube.com/watch?v=rsDdM754a1Y) | A one-billion-parameter vision model, two compression settings, against ready-made text and an OCR model on real invoices. Aggregate results only, EN + TR transcripts. |
 | [`1.1.2.1-1`](releases/1.1.2.1-1/) | [Custom test: Gemma 3 1B, part 1](https://www.youtube.com/watch?v=cAipizoqJAM) | Synthetic and real invoices, sealed test, five weight files. Aggregate results, model archive, EN + TR transcripts. |
 | [`1.1.2.1-2`](releases/1.1.2.1-2/) | [Custom test: Gemma 3 1B, part 2](https://www.youtube.com/watch?v=V533NGaLVa0) | Same model, better reader: the ladder from 27 to 108 (sealed) and 134 (exploration) of 300 real invoices. Aggregate results, EN + TR transcripts. |
+| [`1.1.2.2`](releases/1.1.2.2/) | Custom test: MiniCPM5 1B | Clean e-invoices 195 of 200 with our software; real scans 23 of 300 alone, 107 with software and a vote of nine readings (sealed). Aggregate results, EN + TR transcripts. |
 
 The prompt and scoring rules are also in plain text: [`docs/PROMPT.md`](docs/PROMPT.md), [`docs/SCORING.md`](docs/SCORING.md).
 
