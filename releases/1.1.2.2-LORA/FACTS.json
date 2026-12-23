@@ -1,0 +1,271 @@
+{
+  "release": "1.1.2.2-LORA",
+  "model": "MiniCPM5 1B (8-bit GGUF), original and with a LoRA layer merged in",
+  "rule": "an invoice counts only when all four asked fields are right",
+  "sealed_real_scans_300": {
+    "original": {
+      "model_alone_ready_made_text": {
+        "right": 34,
+        "of": 300,
+        "layouts_seen_before_152": 16,
+        "new_layouts_and_sellers_148": 18,
+        "fields_right_of_asked": {
+          "invoice_number": [
+            188,
+            268
+          ],
+          "invoice_date": [
+            221,
+            287
+          ],
+          "total_amount": [
+            165,
+            291
+          ],
+          "seller_name": [
+            88,
+            251
+          ]
+        }
+      },
+      "plus_software_ready_made_text": {
+        "right": 69,
+        "of": 300,
+        "layouts_seen_before_152": 32,
+        "new_layouts_and_sellers_148": 37,
+        "fields_right_of_asked": {
+          "invoice_number": [
+            179,
+            268
+          ],
+          "invoice_date": [
+            257,
+            287
+          ],
+          "total_amount": [
+            226,
+            291
+          ],
+          "seller_name": [
+            95,
+            251
+          ]
+        }
+      },
+      "plus_chosen_reader": {
+        "right": 90,
+        "of": 300,
+        "layouts_seen_before_152": 40,
+        "new_layouts_and_sellers_148": 50,
+        "fields_right_of_asked": {
+          "invoice_number": [
+            207,
+            268
+          ],
+          "invoice_date": [
+            259,
+            287
+          ],
+          "total_amount": [
+            236,
+            291
+          ],
+          "seller_name": [
+            97,
+            251
+          ]
+        }
+      },
+      "plus_vote_of_nine_readings": {
+        "right": 114,
+        "of": 300,
+        "layouts_seen_before_152": 54,
+        "new_layouts_and_sellers_148": 60,
+        "fields_right_of_asked": {
+          "invoice_number": [
+            219,
+            268
+          ],
+          "invoice_date": [
+            269,
+            287
+          ],
+          "total_amount": [
+            241,
+            291
+          ],
+          "seller_name": [
+            123,
+            251
+          ]
+        }
+      }
+    },
+    "trained": {
+      "model_alone_ready_made_text": {
+        "right": 111,
+        "of": 300,
+        "layouts_seen_before_152": 38,
+        "new_layouts_and_sellers_148": 73,
+        "fields_right_of_asked": {
+          "invoice_number": [
+            219,
+            268
+          ],
+          "invoice_date": [
+            268,
+            287
+          ],
+          "total_amount": [
+            223,
+            291
+          ],
+          "seller_name": [
+            131,
+            251
+          ]
+        }
+      },
+      "plus_software_ready_made_text": {
+        "right": 121,
+        "of": 300,
+        "layouts_seen_before_152": 50,
+        "new_layouts_and_sellers_148": 71,
+        "fields_right_of_asked": {
+          "invoice_number": [
+            222,
+            268
+          ],
+          "invoice_date": [
+            271,
+            287
+          ],
+          "total_amount": [
+            230,
+            291
+          ],
+          "seller_name": [
+            135,
+            251
+          ]
+        }
+      },
+      "plus_chosen_reader": {
+        "right": 131,
+        "of": 300,
+        "layouts_seen_before_152": 59,
+        "new_layouts_and_sellers_148": 72,
+        "fields_right_of_asked": {
+          "invoice_number": [
+            228,
+            268
+          ],
+          "invoice_date": [
+            257,
+            287
+          ],
+          "total_amount": [
+            239,
+            291
+          ],
+          "seller_name": [
+            147,
+            251
+          ]
+        }
+      },
+      "plus_vote_of_nine_readings": {
+        "right": 164,
+        "of": 300,
+        "layouts_seen_before_152": 76,
+        "new_layouts_and_sellers_148": 88,
+        "fields_right_of_asked": {
+          "invoice_number": [
+            246,
+            268
+          ],
+          "invoice_date": [
+            276,
+            287
+          ],
+          "total_amount": [
+            247,
+            291
+          ],
+          "seller_name": [
+            165,
+            251
+          ]
+        }
+      }
+    },
+    "comparisons_original_vs_trained": {
+      "plus_vote_of_nine_readings": {
+        "fixed": 68,
+        "broken": 18,
+        "mcnemar_p": "<0.0001"
+      },
+      "model_alone_ready_made_text": {
+        "fixed": 85,
+        "broken": 8,
+        "mcnemar_p": "<0.0001"
+      },
+      "plus_software_ready_made_text": {
+        "fixed": 63,
+        "broken": 11,
+        "mcnemar_p": "<0.0001"
+      },
+      "plus_chosen_reader": {
+        "fixed": 60,
+        "broken": 19,
+        "mcnemar_p": "<0.0001"
+      }
+    },
+    "trained_one_reading_vs_original_nine_readings": {
+      "fixed": 53,
+      "broken": 36,
+      "mcnemar_p": 0.0893
+    },
+    "trained_one_reading_vs_trained_nine_readings": {
+      "fixed": 38,
+      "broken": 5,
+      "mcnemar_p": "<0.0001"
+    }
+  },
+  "clean_synthetic_200_new_seed": {
+    "original": {
+      "model_alone": 191,
+      "with_software": 198
+    },
+    "trained": {
+      "model_alone": 148,
+      "with_software": 189
+    }
+  },
+  "practice_set_261_vote_of_nine": {
+    "no_training": 106,
+    "500_examples": 138,
+    "2000_examples": 149,
+    "8000_examples": 147,
+    "2000_examples_rank_64": 137
+  },
+  "fresh_check_200_real_scans_vote_of_nine": {
+    "original": 73,
+    "trained": 95
+  },
+  "training": {
+    "method": "LoRA",
+    "rank": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "epochs": 2,
+    "steps": 250,
+    "batch": 16,
+    "learning_rate": "2e-4, cosine",
+    "examples": 2000,
+    "real_invoices": 0,
+    "seconds_on_a100_shared_with_readers": 352,
+    "base": "openbmb/MiniCPM5-1B",
+    "gguf_sha256": "82a169cf00bedffd05213e414c6eba5d1222e2a1d3c67a3a50d687afd1178a99"
+  }
+}

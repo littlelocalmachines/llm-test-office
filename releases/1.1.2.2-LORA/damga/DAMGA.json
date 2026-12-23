@@ -1,0 +1,18 @@
+{
+  "freetsa": {
+    "url": "https://freetsa.org/tsr",
+    "durum": 200,
+    "istek_ani": "2026-12-23T14:36:16+00:00",
+    "damga_zamani": "Dec 23 14:36:13.633 2026 GMT",
+    "dogrulama": "Verification: OK\r\nUsing configuration from C:/Program Files/Git/mingw64/etc/ssl//openssl.cnf\r\nWarning: certificate from 'C:\\ASGARD_YAYIN\\llm-test-office\\releases\\1.1.2.2-LORA\\damga\\freetsa_tsa.crt' with subject '/O=Free TSA/OU=TSA/description=This certificate digitally signs documents and time stamp requests made using the freetsa.org online services/CN=www.freetsa.org/emailAddress=busilezas@mailbox.org/L=Wuerzburg/C=DE/ST=Bayern' is not a CA cert",
+    "dogrulandi": true
+  },
+  "digicert": {
+    "url": "http://timestamp.digicert.com",
+    "durum": 200,
+    "istek_ani": "2026-12-23T14:36:17+00:00",
+    "damga_zamani": "Dec 23 14:36:14 2026 GMT",
+    "dogrulama": "Verification: OK\r\nUsing configuration from C:/Program Files/Git/mingw64/etc/ssl//openssl.cnf",
+    "dogrulandi": true
+  }
+}
